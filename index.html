@@ -381,6 +381,17 @@ kbd{font:600 12px var(--sans);border:1px solid var(--ln);border-bottom-width:2px
  .brk b{font-size:16px}
  #toast{font-size:13.5px;padding:10px 20px}
 }
+.hdr .wb{width:100%;margin:8px 0 2px;display:flex;justify-content:center}
+
+:root{--okb:#C6E8D5;--bdb:#F4C6C1}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--okb:#1D5239;--bdb:#63271F}}
+:root[data-theme="dark"]{--okb:#1D5239;--bdb:#63271F}
+.ch.ok,.ch.bad{border-width:2px}
+.ch.ok{box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 28%,transparent)}
+.ch.bad{box-shadow:0 0 0 3px color-mix(in srgb,var(--bd) 28%,transparent)}
+.tf button.ok{border-width:2px;font-weight:600}
+.tf button.bad{border-width:2px;font-weight:600}
+@media (min-width:1000px){.qs.rv.in:not(.active):has(.fb){opacity:1}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -471,9 +482,10 @@ const PT=[['Phần I','Trắc nghiệm nhiều phương án lựa chọn'],['Ph�
 function hdr(){
   const n=S.items.length,d=S.items.filter(answered).length,k=S.items.filter(i=>S.done?!full(i):answered(i)&&!full(i)).length;
   return `<div class="r"><button class="link" data-a="home">‹ Thoát</button><button class="tg" data-a="theme" aria-label="Đổi giao diện sáng hoặc tối">◐</button><div class="bar"><i style="width:${d/n*100}%"></i></div><span class="meta">${d}/${n}</span><button class="btn seal-b${d===n&&!S.done?' ready':''}" data-a="finish">${S.done?'Xem kết quả':'Nộp bài'}</button></div>
+  ${k?`<button class="btn seal-b wb" data-a="redo">↻ Làm lại ${k} câu sai</button>`:''}
   <div class="ring" style="--p:${d/n*100}"><span><b>${d}</b><small>/ ${n} câu</small></span></div>
   <div class="combo ${S.streak>=2?'on':''}"><b>${S.streak}</b> câu đúng liên tiếp</div>
-  <details ${S.nav?'open':''}><summary>Danh sách câu</summary><div class="nav">${S.items.map((x,i)=>{
+  <details ${S.nav?'open':''}><summary>Danh sách câu · ${cfg.mode==='practice'?'Luyện tập':'Thi thử, chấm khi nộp bài'}</summary><div class="nav">${S.items.map((x,i)=>{
     let c='';
     if(S.done||(cfg.mode==='practice'&&answered(x)))c=S.done||answered(x)?(full(x)?'ok':'bad'):'';else if(answered(x))c='done';
     return `<button class="${c}" data-a="go" data-i="${i}" aria-label="Câu ${i+1}">${i+1}</button>`}).join('')}</div><div class="hacts"><button class="link" data-a="restart">↻ Làm lại từ đầu</button>${k?`<button class="link" data-a="redo">Làm lại ${k} câu sai</button>`:''}</div></details>
@@ -568,7 +580,7 @@ document.addEventListener('click',e=>{
     if(S.done){S.view='result';render();window.scrollTo(0,0);return}
     const un=S.items.filter(i=>!answered(i)).length;if(!un||confirmFinish(un))finish();return}
   if(a==='review'){S.view=null;render();window.scrollTo(0,0);return}
-  if(a==='redo'){const l=S.items.filter(i=>S.done?!full(i):answered(i)&&!full(i));if(l.length)start(l);return}
+  if(a==='redo'){const un=S.items.filter(i=>!answered(i)).length;if(!S.done&&un&&!b.dataset.arm){b.dataset.arm=1;b.textContent='Còn '+un+' câu chưa làm, bấm lại để chuyển';return}const l=S.items.filter(i=>S.done?!full(i):answered(i)&&!full(i));if(l.length)start(l);return}
   if(a==='redowrong'){const l=S.items.filter(i=>i.part===+d.p&&!full(i));if(l.length)start(l);return}
   if(a==='redopart'){start(ITEMS.filter(i=>i.part===+d.p));return}
   if(a==='restart'){if(S.done||!Object.keys(S.ans).length||b.dataset.arm)start(S.items);else{b.dataset.arm=1;b.textContent='Bấm lại để làm lại từ đầu'}return}
