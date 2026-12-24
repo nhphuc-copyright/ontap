@@ -1,615 +1,95 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-<meta charset="utf-8">
-<title>Ôn tập Lịch sử 12</title>
-<meta name="claude:search" content="Web ôn tập trắc nghiệm Lịch sử lớp 12 cho đề cương cuối học kì I, gồm 62 câu: trắc nghiệm nhiều lựa chọn, câu chùm đọc hiểu tư liệu và đúng/sai. Có chế độ luyện tập chấm ngay, chế độ thi thử chấm cuối bài, xem lại câu sai. Giao diện giấy mực với con dấu đỏ.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap" rel="stylesheet">
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ôn tập Hóa 12</title>
+<meta name="claude:search" content="Web ôn tập trắc nghiệm Hóa học lớp 12 gồm mã đề 002 và 003. Chọn đáp án là thấy kết quả ngay, có làm lại toàn bộ và làm lại câu sai.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#E9ECE8;--sf:#F8F9F6;--ink:#17252A;--mu:#5B6B6B;--ln:#CBD3CD;--seal:#B3261E;--dot:rgba(23,37,42,.08);--ok:#1F7A52;--okb:#DCEFE4;--bd:#B3261E;--bdb:#F6DAD7;--sel:#E3E9F2;--brass:#9A7B2F;
---serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11191B;--sf:#192326;--ink:#E6ECE8;--mu:#93A3A0;--ln:#2C3B3E;--seal:#E5675C;--dot:rgba(230,236,232,.07);--ok:#5CC08F;--okb:#17382B;--bd:#F08277;--bdb:#44201D;--sel:#233044;--brass:#D2B263;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#11191B;--sf:#192326;--ink:#E6ECE8;--mu:#93A3A0;--ln:#2C3B3E;--seal:#E5675C;--dot:rgba(230,236,232,.07);--ok:#5CC08F;--okb:#17382B;--bd:#F08277;--bdb:#44201D;--sel:#233044;--brass:#D2B263;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-button{font:inherit;color:inherit;cursor:pointer}
-button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
-.wrap{max-width:760px;margin:0 auto;padding:20px 18px 48px}
-body::before{content:'';position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
-.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);margin:0 -18px 22px;padding:10px 18px 8px;border-bottom:1px solid var(--ln)}
-.hdr .r{display:flex;align-items:center;gap:12px}
-.hdr .r .bar{flex:1;margin:0}
-.hdr .btn{padding:7px 14px;font-size:14px}
-.hdr .nav{max-height:38vh;overflow:auto;margin:10px 0 4px}
-.ph{font-size:24px;margin:34px 0 4px;padding-top:6px}
-.ph small{display:block;font:400 14px var(--sans);color:var(--mu);margin-top:4px}
-.qs{margin:0 0 34px;padding-bottom:30px;border-bottom:1px solid var(--ln);scroll-margin-top:90px}
-.qs:last-of-type{border:0}
-.tag{font-size:13px;color:var(--mu);margin:0 0 6px}
-.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;min-height:40px}
-.link{background:none;border:0;color:var(--mu);padding:8px 0;font-size:14px}
-.link:hover{color:var(--ink)}
-h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.15}
-.hero h1{font-size:clamp(44px,12vw,76px);font-weight:700;letter-spacing:-.02em;margin-top:18px}
-.hero p{color:var(--mu);margin:10px 0 0;max-width:46ch}
-.seal{display:inline-grid;place-items:center;background:var(--seal);color:#fff;font-family:var(--serif);font-weight:700;width:54px;height:54px;font-size:28px;border-radius:4px;transform:rotate(-3deg);box-shadow:inset 0 0 0 3px var(--seal),inset 0 0 0 4.5px rgba(255,255,255,.55);flex:none}
-.hero .seal{width:64px;height:64px;font-size:30px}
-.parts{display:grid;gap:12px;margin:30px 0 22px}
-.part{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;text-align:left;background:var(--sf);border:1px solid var(--ln);border-radius:6px;padding:16px 18px;width:100%}
-.part:hover{border-color:var(--ink)}
-.part b{font-family:var(--serif);font-size:20px;font-weight:600;display:block;line-height:1.25}
-.part small{color:var(--mu);font-size:13.5px}
-.part .seal{width:42px;height:42px;font-size:20px}
-.part .n{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--mu)}
-.box{background:var(--sf);border:1px solid var(--ln);border-radius:6px;padding:6px 18px;margin-bottom:16px}
-.opt{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--ln)}
-.opt:last-child{border:0}
-.opt small{display:block;color:var(--mu);font-size:13px}
-.seg{display:flex;border:1px solid var(--ln);border-radius:6px;overflow:hidden;flex:none}
-.seg button{background:none;border:0;padding:8px 14px;font-size:14px}
-.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-.row{display:flex;gap:10px;flex-wrap:wrap}
-.btn{border:1px solid var(--ink);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:6px;font-weight:600}
-.btn.ghost{background:none;color:var(--ink)}
-.btn.seal-b{background:var(--seal);border-color:var(--seal);color:#fff}
-.btn:disabled{opacity:.4;cursor:default}
-.bar{height:6px;background:var(--ln);border-radius:3px;overflow:hidden;margin:6px 0 20px}
-.bar i{display:block;height:100%;background:var(--seal);transition:width .25s}
-.meta{display:flex;justify-content:space-between;color:var(--mu);font-size:14px}
-.qhead{display:flex;gap:16px;align-items:flex-start;margin:6px 0 18px}
-.qhead h2{font-size:clamp(21px,4.6vw,26px);font-weight:600;line-height:1.35;padding-top:2px}
-.pass{background:var(--sf);border-left:4px solid var(--brass);padding:14px 18px;margin:0 0 20px;border-radius:0 6px 6px 0;font-family:var(--serif);font-size:18px;line-height:1.65}
-.pass cite{display:block;font:italic 13.5px/1.5 var(--sans);color:var(--mu);margin-top:8px}
-.gt{font-size:13.5px;color:var(--mu);margin:0 0 6px;font-weight:500}
-.ch{display:flex;gap:12px;width:100%;text-align:left;background:var(--sf);border:1.5px solid var(--ln);border-radius:6px;padding:13px 16px;margin-bottom:10px;align-items:flex-start}
-.ch:not(:disabled):hover{border-color:var(--ink)}
-.ch .k{font-family:var(--serif);font-weight:700;width:24px;flex:none;color:var(--mu)}
-.ch.sel{background:var(--sel);border-color:var(--ink)}
-.ch.ok{background:var(--okb);border-color:var(--ok)}
-.ch.ok .k{color:var(--ok)}
-.ch.bad{background:var(--bdb);border-color:var(--bd)}
-.ch.bad .k{color:var(--bd)}
-.ch:disabled{cursor:default;color:inherit}
-.st{background:var(--sf);border:1.5px solid var(--ln);border-radius:6px;padding:14px 16px;margin-bottom:10px}
-.st.ok{border-color:var(--ok)}.st.bad{border-color:var(--bd)}
-.st p{margin:0 0 10px}
-.st p b{font-family:var(--serif);margin-right:8px;color:var(--mu)}
-.tf{display:flex;gap:8px}
-.tf button{flex:1;padding:9px;border:1.5px solid var(--ln);background:none;border-radius:6px;font-weight:500}
-.tf button:not(:disabled):hover{border-color:var(--ink)}
-.tf button.sel{background:var(--sel);border-color:var(--ink)}
-.tf button.ok{background:var(--okb);border-color:var(--ok);color:var(--ok)}
-.tf button.bad{background:var(--bdb);border-color:var(--bd);color:var(--bd)}
-.tf button:disabled{cursor:default}
-.fb{font-size:14px;margin:8px 0 0;font-weight:500}
-.fb.ok{color:var(--ok)}.fb.bad{color:var(--bd)}
-.dock{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--ln);padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px))}
-.dock div{max-width:760px;margin:0 auto;display:flex;gap:10px}
-.dock .btn{flex:1;padding:12px 8px}
-.nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;margin:14px 0 24px}
-.nav button{aspect-ratio:1;border:1.5px solid var(--ln);background:var(--sf);border-radius:4px;font-weight:500;font-size:14px}
-.nav .done{background:var(--sel);border-color:var(--mu)}
-.nav .ok{background:var(--okb);border-color:var(--ok)}
-.nav .bad{background:var(--bdb);border-color:var(--bd)}
-.nav .cur{outline:3px solid var(--brass);outline-offset:1px}
-details summary{cursor:pointer;color:var(--mu);font-size:14px;padding:6px 0}
-.res{text-align:center;margin:20px 0 28px}
-.res .seal{width:120px;height:120px;font-size:44px;margin-bottom:14px}
-.res h2{font-size:30px}
-.res p{color:var(--mu);margin:6px 0 0}
-.brk{display:grid;gap:8px;margin-bottom:22px}
-.brk div{display:flex;justify-content:space-between;background:var(--sf);border:1px solid var(--ln);border-radius:6px;padding:11px 16px}
-.brk b{font-family:var(--serif);font-size:18px}
-.empty{color:var(--mu);font-size:14px;margin:0 0 14px}
-
-.hm{display:block}
-.hm .hero{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
-.cta{padding:14px 28px;font-size:17px;white-space:nowrap}
-.cta small{display:block;font:400 12.5px var(--sans);opacity:.85}
-.below{display:grid;gap:16px}
-.below .box{margin:0}
-
-.badge{display:inline-block;background:var(--seal);color:#fff;font:600 14px var(--sans);padding:1px 9px;border-radius:12px;vertical-align:middle;margin-left:6px}
-.wr h3{font-size:21px;margin:12px 0 4px}
-.wr{padding-bottom:14px}
-.part .n small{display:block;font:400 12px var(--sans);color:var(--mu);text-align:right}
-.lay{display:block}
-@media (min-width:1000px){
- .wrap{max-width:1140px;padding:36px 32px 64px}
-
- .hm{max-width:1040px;margin:0 auto;padding-top:20px}
- .hm .hero{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:40px}
- .hm .hero h1{font-size:88px}
- .hm .hero p{font-size:18px}
- .hm .parts{grid-template-columns:repeat(3,1fr);gap:16px;margin:40px 0 16px}
- .hm .part{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-height:210px;padding:24px}
- .hm .part b{font-size:23px}
- .hm .part .n{margin-top:auto;font-size:48px;line-height:1}
- .hm .part .n small{display:inline;margin-left:8px;font-size:14px}
- .below{grid-template-columns:1fr 1fr;align-items:stretch}
- .lay{display:grid;grid-template-columns:290px minmax(0,1fr);gap:56px;align-items:start}
- .lay main{max-width:740px}
- .hdr{top:24px;margin:0;border:1px solid var(--ln);border-radius:8px;background:var(--sf);padding:18px;max-height:calc(100vh - 48px);overflow:auto}
- .hdr .r{flex-wrap:wrap}
- .hdr .r .bar{order:3;flex-basis:100%;margin:4px 0 2px}
- .hdr .r .meta{margin-left:auto}
- .hdr .r .btn{order:4;flex-basis:100%;padding:11px}
- .hdr .nav{max-height:none;grid-template-columns:repeat(5,1fr)}
- .hdr summary{pointer-events:none;list-style:none;font-weight:500;color:var(--ink);margin-top:10px}
- .hdr summary::-webkit-details-marker{display:none}
- .qs{scroll-margin-top:24px}
- .qhead h2{font-size:26px}
- .ch{padding:15px 18px}
- .res{margin-top:40px}
- .wrap>.top,.wrap>.res,.wrap>.brk,.wrap>.row,.wrap>.empty,.wrap>details,.wrap>p{max-width:640px;margin-left:auto;margin-right:auto}
-}
-
-body{background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:24px 24px}
-.wrap{overflow-x:clip}
-.hm .hero{position:relative;isolation:isolate}
-.hm .hero::after{content:'史';position:absolute;right:-6px;top:-70px;font:700 300px/1 var(--serif);color:var(--seal);opacity:.07;z-index:-1;pointer-events:none}
-.box,.part,.qs{box-shadow:0 1px 0 var(--ln),0 14px 28px -24px rgba(0,0,0,.45)}
-.part,.btn,.ch,.tf button,.seg button,.nav button,.seal{transition:transform .2s,box-shadow .25s,border-color .2s,background .2s,color .2s}
-.part{position:relative;overflow:hidden}
-.part::before{content:'';position:absolute;left:0;top:0;height:3px;width:0;background:var(--seal);transition:width .35s}
-.part:hover{transform:translateY(-4px);box-shadow:0 18px 30px -20px rgba(0,0,0,.55);border-color:var(--seal)}
-.part:hover::before{width:100%}
-.part:hover .seal{transform:rotate(3deg) scale(1.08)}
-.btn:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 10px 20px -12px rgba(0,0,0,.6)}
-.btn:not(:disabled):active{transform:translateY(1px);box-shadow:none}
-.ch:not(:disabled):hover{transform:translateX(4px)}
-.ch:not(:disabled):active{transform:scale(.99)}
-.nav button:hover{transform:scale(1.12)}
-.qs{padding:18px 16px;border:1px solid var(--ln);background:var(--sf);border-radius:10px;margin:0 0 20px}
-.qs:last-of-type{border:1px solid var(--ln)}
-.qs :where(.ch,.st){background:var(--bg)}
-.qs .pass{background:var(--bg)}
-.hdr{box-shadow:0 8px 14px -14px rgba(0,0,0,.6)}
-.cf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:30}
-.cf i{position:absolute;top:-20px;left:var(--x);width:9px;height:14px;background:var(--c);animation:fall var(--d) var(--w) cubic-bezier(.3,.6,.5,1) forwards}
-@keyframes fall{to{transform:translateY(105vh) rotate(var(--r))}}
-@keyframes up{from{opacity:0;transform:translateY(16px)}}
-@keyframes fadein{from{opacity:0}}
-@keyframes stamp{from{transform:scale(2.6) rotate(-20deg);opacity:0}55%{opacity:1}}
-@keyframes pop{0%{transform:scale(.96)}50%{transform:scale(1.035)}100%{transform:scale(1)}}
-@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
-@keyframes ready{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--seal) 55%,transparent)}60%{box-shadow:0 0 0 11px transparent}}
-@media (min-width:1000px){
- .qs{padding:28px 32px}
- .hdr{box-shadow:0 14px 30px -24px rgba(0,0,0,.6)}
-}
-@media (prefers-reduced-motion:no-preference){
- html{scroll-behavior:smooth}
- .rv{opacity:0;transform:translateY(18px);transition:opacity .5s,transform .5s}
- .rv.in{opacity:1;transform:none}
- .fx{animation:fadein .35s backwards}
- .fx .hero .seal,.fx .res .seal{animation:stamp .7s .1s backwards cubic-bezier(.2,1.4,.4,1)}
- .fx .hero h1{animation:up .6s .15s backwards}
- .fx .hero p{animation:up .6s .25s backwards}
- .fx .cta{animation:up .6s .35s backwards}
- .fx .part{animation:up .55s calc(.3s + var(--i,0)*90ms) backwards}
- .fx .below>*{animation:up .55s .6s backwards}
- .fx .res h2,.fx .res p{animation:up .5s .5s backwards}
- .fx .brk div{animation:up .45s .6s backwards}
- .ch.ok.fresh,.tf .ok.fresh{animation:pop .45s cubic-bezier(.2,1.5,.4,1)}
- .ch.bad.fresh,.tf .bad.fresh{animation:shake .4s}
- .ch.fresh~.fb,.st:has(.fresh) .fb{animation:up .35s}
- .btn.ready{animation:ready 1.6s infinite}
-}
-
-@property --p{syntax:'<number>';inherits:false;initial-value:0}
-:root{--gold:#E2BE6A}
-.hm .hero{background:linear-gradient(125deg,#4E0C0A,#821812 55%,#B3261E);color:#FBF3E4;border-radius:14px;padding:30px 24px 38px;overflow:hidden;box-shadow:0 30px 50px -30px rgba(120,20,14,.8)}
-.hm .hero::after{display:none}
-.hm .hero h1{color:#FBF3E4}
-.hm .hero p{color:rgba(251,243,228,.82)}
-.hm .hero>div,.hm .hero>button{position:relative;z-index:1}
-.hero .seal,.res .seal{background:var(--gold);color:#4A0D0A;box-shadow:inset 0 0 0 3px var(--gold),inset 0 0 0 4.5px rgba(74,13,10,.45)}
-.cta{background:var(--gold);border-color:var(--gold);color:#3A0A08;padding:16px 34px;font-size:18px;box-shadow:0 14px 26px -14px rgba(0,0,0,.7)}
-.pill{display:inline-flex;align-items:center;gap:12px;margin-top:18px;background:rgba(0,0,0,.28);border:1px solid rgba(226,190,106,.45);border-radius:99px;padding:6px 16px;font-size:14px}
-.pill i{display:block;width:90px;height:5px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden}
-.pill u{display:block;height:100%;background:var(--gold);text-decoration:none;transition:width .8s}
-.drum{position:absolute;right:-100px;top:-70px;width:310px;height:310px;border-radius:50%;pointer-events:none;opacity:.5;
- background:radial-gradient(circle,var(--gold) 0 5%,transparent 5.5%),repeating-radial-gradient(circle,transparent 0 11px,rgba(226,190,106,.45) 11px 13px)}
-.drum::before{content:'';position:absolute;inset:17%;border-radius:50%;background:repeating-conic-gradient(var(--gold) 0 7deg,transparent 7deg 25.714deg);-webkit-mask:radial-gradient(circle,transparent 0 24%,#000 25%);mask:radial-gradient(circle,transparent 0 24%,#000 25%)}
-.zz{position:absolute;left:0;right:0;bottom:0;height:9px;background:conic-gradient(from -45deg at bottom,transparent,var(--gold) 1deg 90deg,transparent 91deg) 0 0/18px 9px repeat-x;opacity:.9}
-.part .rn{position:absolute;right:14px;bottom:-26px;font:700 130px/1 var(--serif);color:var(--seal);opacity:.07;pointer-events:none;font-style:normal}
-.part .pg{position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--ln)}
-.part .pg i{display:block;height:100%;background:var(--ok);transition:width .8s}
-.ph{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;font-size:26px}
-.ph::before{content:attr(data-r);grid-row:span 2;display:grid;place-items:center;min-width:48px;height:48px;padding:0 8px;background:var(--seal);color:#fff;border-radius:4px;transform:rotate(-3deg);font:700 21px var(--serif);box-shadow:inset 0 0 0 3px var(--seal),inset 0 0 0 4.5px rgba(255,255,255,.55)}
-.ph small{margin:0}
-.qs{box-shadow:inset 5px 0 0 var(--acc,var(--ln)),0 16px 30px -24px rgba(0,0,0,.5);padding-left:22px}
-.qs:has(.fb.ok){--acc:var(--ok)}
-.qs:has(.fb.bad){--acc:var(--bd)}
-.tag{display:inline-block;background:color-mix(in srgb,var(--brass) 18%,transparent);color:var(--brass);padding:1px 11px;border-radius:99px;font-weight:500}
-.qhead .seal{width:48px;height:48px;font-size:23px}
-.pass{position:relative;padding:20px 22px 18px 54px}
-.pass::before{content:'\201C';position:absolute;left:15px;top:6px;font:700 64px/1 var(--serif);color:var(--brass);opacity:.85}
-.ch{align-items:center;border-radius:10px}
-.ch .k{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--ln);display:grid;place-items:center;font-size:15px;color:var(--mu);background:var(--sf)}
-.ch.sel .k{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.ch.ok .k,.ch.bad .k{font-size:0;color:#fff}
-.ch.ok .k{background:var(--ok);border-color:var(--ok)}
-.ch.bad .k{background:var(--bd);border-color:var(--bd)}
-.ch.ok .k::after,.ch.bad .k::after{font-size:16px;font-family:var(--sans)}
-.ch.ok .k::after{content:'\2713'}
-.ch.bad .k::after{content:'\2715'}
-.st{border-radius:10px}
-.tf button{padding:11px;border-radius:8px}
-.tf button.ok::before{content:'\2713  '}
-.tf button.bad::before{content:'\2715  '}
-.ring{display:none;--p:0;position:relative;width:128px;height:128px;border-radius:50%;margin:16px auto 8px;place-items:center;text-align:center;background:conic-gradient(var(--seal) calc(var(--p)*1%),var(--ln) 0);transition:--p .7s}
-.ring::before{content:'';position:absolute;inset:11px;border-radius:50%;background:var(--sf)}
-.ring span{position:relative}
-.ring b{display:block;font:700 38px/1 var(--serif)}
-.ring small{color:var(--mu);font-size:13px}
-.res{background:linear-gradient(125deg,#4E0C0A,#821812 55%,#B3261E);color:#FBF3E4;border-radius:14px;padding:38px 20px 44px;position:relative;overflow:hidden}
-.res p{color:rgba(251,243,228,.82)}
-.res>:not(.drum):not(.zz){position:relative;z-index:1}
-.res .seal{width:140px;height:140px;font-size:52px}
-@media (min-width:1000px){
- .hm .hero{flex-direction:row;padding:52px 56px 58px;border-radius:18px}
- .hm .hero h1{font-size:92px}
- .drum{right:-70px;top:50%;margin-top:-215px;width:430px;height:430px}
- .ring{display:grid}
- .hdr .r .bar,.hdr .r .meta{display:none}
- .part .rn{font-size:170px}
-}
-@media (prefers-reduced-motion:no-preference){
- .drum{animation:spin 140s linear infinite}
- @keyframes spin{to{transform:rotate(360deg)}}
-}
-
-.hm .hero{padding-bottom:84px}
-.hm .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(520px circle at var(--mx,72%) var(--my,28%),rgba(255,214,130,.2),transparent 62%);pointer-events:none}
-.hm .hero>.tg{position:absolute;top:16px;right:16px;z-index:3;color:#FBF3E4}
-.hm .hero>.mq{position:absolute;left:0;right:0;bottom:9px;height:38px;overflow:hidden;border-top:1px solid rgba(226,190,106,.3);background:rgba(0,0,0,.2);display:flex;align-items:center;pointer-events:none}
-.mq>div{display:flex;white-space:nowrap;width:max-content}
-.mq span{padding:0 24px;font-size:13px;color:rgba(251,243,228,.8);position:relative}
-.mq span::after{content:'\25C6';position:absolute;right:-4px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:8px}
-.drum{translate:calc(var(--px,0)*-20px) calc(var(--py,0)*-20px);transition:translate .25s}
-.tg{width:38px;height:38px;border-radius:50%;border:1px solid currentColor;background:none;font-size:18px;opacity:.75;display:grid;place-items:center;flex:none;line-height:1}
-.tg:hover{opacity:1;transform:rotate(180deg)}
-.hdr .tg{margin-left:auto;color:var(--ink);width:34px;height:34px;font-size:16px}
-.part::after{content:'';position:absolute;inset:0;background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--seal) 20%,transparent),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
-.part:hover::after{opacity:1}
-.set h3{font-size:21px;margin:12px 0 0}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}
-.tile{position:relative;text-align:left;background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:14px 16px}
-.tile b{font:600 19px var(--serif);display:block}
-.tile small{display:block;color:var(--mu);font-size:13px;line-height:1.45;margin-top:4px}
-.tile:hover{border-color:var(--ink)}
-.tile[aria-pressed="true"]{border-color:var(--seal);background:color-mix(in srgb,var(--seal) 9%,var(--bg))}
-.tile[aria-pressed="true"]::after{content:'\2713';position:absolute;top:10px;right:13px;color:var(--seal);font-weight:700}
-.sw{display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;background:none;border:0;border-top:1px solid var(--ln);padding:14px 0 8px;margin-top:8px;text-align:left}
-.sw b{display:block;font-weight:500}
-.sw small{color:var(--mu);font-size:13px}
-.sw i{flex:none;width:48px;height:27px;border-radius:99px;background:var(--ln);position:relative;transition:background .25s}
-.sw i::after{content:'';position:absolute;top:3px;left:3px;width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.35);transition:transform .3s cubic-bezier(.2,1.5,.4,1)}
-.sw[aria-checked="true"] i{background:var(--seal)}
-.sw[aria-checked="true"] i::after{transform:translateX(21px)}
-.combo{display:none;text-align:center;color:var(--brass);font-size:13px;font-weight:600;margin:0 0 6px}
-.combo b{font:700 22px var(--serif);margin-right:4px}
-.keys{display:none;margin:16px 0 0;font-size:12.5px;color:var(--mu);line-height:2}
-kbd{font:600 12px var(--sans);border:1px solid var(--ln);border-bottom-width:2px;border-radius:5px;padding:1px 7px;background:var(--bg);color:var(--ink)}
-.qs.active{border-color:color-mix(in srgb,var(--seal) 50%,var(--ln))}
-#toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom,0px));transform:translate(-50%,50px);opacity:0;background:var(--ink);color:var(--bg);padding:12px 24px;border-radius:99px;font-weight:600;z-index:40;pointer-events:none;box-shadow:0 14px 30px -12px rgba(0,0,0,.6);transition:transform .4s cubic-bezier(.2,1.5,.4,1),opacity .25s}
-#toast.show{opacity:1;transform:translate(-50%,0)}
-.sp{position:fixed;left:0;top:0;width:7px;height:7px;margin:-3px;border-radius:50%;background:var(--c);pointer-events:none;z-index:35;animation:spk .8s cubic-bezier(.1,.8,.3,1) forwards}
-@keyframes spk{from{transform:translate(var(--x),var(--y)) scale(1.1)}to{transform:translate(calc(var(--x) + var(--dx)),calc(var(--y) + var(--dy))) scale(0);opacity:0}}
-@media (min-width:1000px){
- .hm .hero{padding-bottom:100px}
- .hm .parts{grid-template-columns:1.15fr 1fr}
- .hm .part:nth-child(1){grid-row:span 2;min-height:440px}
- .hm .part:nth-child(1) b{font-size:32px}
- .hm .part:nth-child(1) .n{font-size:118px}
- .hm .part:nth-child(1) .n small{font-size:16px}
- .hm .part:nth-child(1) .rn{font-size:300px}
- .combo.on{display:block}
- .keys{display:block}
- .qs.rv.in:not(.active){opacity:.5}
- .qs.rv.in:not(.active):hover{opacity:.92}
- .qs.active{box-shadow:inset 5px 0 0 var(--acc,var(--seal)),0 26px 44px -28px rgba(0,0,0,.65)}
-}
-@media (prefers-reduced-motion:no-preference){
- .mq>div{animation:mq 55s linear infinite}
- @keyframes mq{to{transform:translateX(-50%)}}
-}
-
-.btn.sm{padding:7px 14px;font-size:14px}
-.brk .pr{flex-wrap:wrap;align-items:center;row-gap:10px}
-.brk .acts{display:flex;gap:8px;flex-wrap:wrap;flex-basis:100%}
-.hacts{display:flex;gap:2px 18px;flex-wrap:wrap;margin-top:4px}
-.hacts .link{padding:6px 0;color:var(--seal);font-weight:500}
-
-@media (max-width:699px){
- body{font-size:14px;line-height:1.55}
- .wrap{padding:12px 14px 40px}
- .hdr{margin:0 -14px 14px;padding:8px 14px 6px}
- .hdr .btn{padding:6px 12px;font-size:12.5px}
- .hdr .meta,.link,summary,.empty{font-size:12.5px}
- .hdr .tg{width:30px;height:30px;font-size:14px}
- .hm .hero{padding:22px 16px 76px}
- .hm .hero h1{font-size:36px}
- .hm .hero p{font-size:13.5px;margin-top:8px}
- .hero .seal{width:48px;height:48px;font-size:22px}
- .pill{font-size:12px;padding:5px 12px;margin-top:12px}
- .cta{padding:11px 20px;font-size:15px}
- .mq span{font-size:11.5px}
- .hm .parts{margin:22px 0 14px;gap:10px}
- .part{padding:12px 14px;gap:12px}
- .part .seal{width:34px;height:34px;font-size:16px}
- .part b{font-size:17px}
- .part small{font-size:12px}
- .part .n{font-size:22px}
- .part .n small{font-size:10.5px}
- .box{padding:4px 14px}
- .set h3,.wr h3{font-size:17px}
- .tile{padding:11px 12px}
- .tile b{font-size:15px}
- .tile small,.sw small{font-size:11.5px}
- .btn{padding:10px 16px;font-size:14px}
- .btn.sm{padding:6px 12px;font-size:12.5px}
- .ph{font-size:19px;margin:24px 0 2px}
- .ph::before{min-width:38px;height:38px;font-size:16px}
- .ph small{font-size:12px}
- .gt,.tag{font-size:11.5px}
- .qs{padding:14px 14px 14px 16px;margin-bottom:14px}
- .qhead{gap:12px;margin:2px 0 12px}
- .qhead .seal{width:36px;height:36px;font-size:17px}
- .qhead h2{font-size:17px;line-height:1.4}
- .pass{font-size:15px;line-height:1.6;padding:14px 14px 12px 40px}
- .pass::before{font-size:48px;left:11px;top:4px}
- .pass cite{font-size:12px}
- .ch{padding:10px 12px;gap:10px;margin-bottom:8px;font-size:14px}
- .ch .k{width:26px;height:26px;font-size:13px}
- .st{padding:11px 12px}
- .st p{font-size:14px;margin-bottom:8px}
- .tf button{padding:8px;font-size:13.5px}
- .fb{font-size:12.5px}
- .nav{grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:5px}
- .nav button{font-size:12.5px}
- .res{padding:26px 14px 32px}
- .res h2{font-size:22px}
- .res .seal{width:96px;height:96px;font-size:34px}
- .brk div{padding:9px 12px;font-size:14px}
- .brk b{font-size:16px}
- #toast{font-size:13.5px;padding:10px 20px}
-}
-.hdr .wb{width:100%;margin:8px 0 2px;display:flex;justify-content:center}
-
-:root{--okb:#C6E8D5;--bdb:#F4C6C1}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--okb:#1D5239;--bdb:#63271F}}
-:root[data-theme="dark"]{--okb:#1D5239;--bdb:#63271F}
-.ch.ok,.ch.bad{border-width:2px}
-.ch.ok{box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 28%,transparent)}
-.ch.bad{box-shadow:0 0 0 3px color-mix(in srgb,var(--bd) 28%,transparent)}
-.tf button.ok{border-width:2px;font-weight:600}
-.tf button.bad{border-width:2px;font-weight:600}
-@media (min-width:1000px){.qs.rv.in:not(.active):has(.fb){opacity:1}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
-</head>
-<body>
-<div class="wrap" id="app"></div>
-<script>
-const DATA={"metadata":{"title":"Đề cương ôn tập kiểm tra cuối học kì I – Môn Lịch sử khối 12","school_year":"2026–2027","status":"Hoàn chỉnh","source_file":"De_Cuong_On_Tap_KTCKI_LS12_2026_2027_Dap_An (1).pdf","language":"vi","counts":{"part_1_questions":36,"part_2_groups":5,"part_2_questions":15,"part_3_questions":11,"part_3_statements":44,"total_questions":62}},"sections":[{"id":"part_1","title":"Phần I. Câu trắc nghiệm nhiều phương án lựa chọn","type":"multiple_choice","questions":[{"id":"p1_q1","number":1,"question":"Ý tưởng xây dựng Cộng đồng ASEAN đã khởi nguồn từ văn kiện nào sau đây?","options":[{"key":"A","text":"Hiến chương ASEAN (2007)."},{"key":"B","text":"Tuyên bố Ba-li II (2003)."},{"key":"C","text":"Tuyên bố Băng Cốc (1967)."},{"key":"D","text":"Tầm nhìn ASEAN 2020 (1997)."}],"answer":"C"},{"id":"p1_q2","number":2,"question":"Văn kiện nào sau đây chính thức khẳng định ý tưởng thành lập Cộng đồng ASEAN?","options":[{"key":"A","text":"Hiến chương ASEAN (2007)."},{"key":"B","text":"Tuyên bố Ba-li II (2003)."},{"key":"C","text":"Tuyên bố Băng Cốc (1967)."},{"key":"D","text":"Tầm nhìn ASEAN 2020 (1997)."}],"answer":"D"},{"id":"p1_q3","number":3,"question":"Cộng đồng ASEAN chính thức được thành lập vào ngày 31-12-2015 dựa trên bao nhiêu trụ cột chính?","options":[{"key":"A","text":"Ba trụ cột."},{"key":"B","text":"Bốn trụ cột."},{"key":"C","text":"Hai trụ cột."},{"key":"D","text":"Năm trụ cột."}],"answer":"A"},{"id":"p1_q4","number":4,"question":"Mục tiêu tổng quát của Cộng đồng ASEAN là xây dựng một tổ chức có đặc điểm nào sau đây?","options":[{"key":"A","text":"Thống nhất dùng một đồng tiền chung duy nhất ở khu vực."},{"key":"B","text":"Liên kết sâu rộng, ràng buộc hơn theo Hiến chương ASEAN."},{"key":"C","text":"Xoá bỏ hoàn toàn khác biệt về thể chế chính trị, kinh tế."},{"key":"D","text":"Thiết lập liên minh quân sự phòng thủ chung đối phó nước lớn."}],"answer":"B"},{"id":"p1_q5","number":5,"question":"Việc triển khai Tầm nhìn Cộng đồng ASEAN sau năm 2025 đặt ra yêu cầu nào sau đây đối với Việt Nam?","options":[{"key":"A","text":"Tập trung công nghiệp nặng truyền thống, hạn chế mở cửa dịch vụ."},{"key":"B","text":"Từ bỏ nguyên tắc đồng thuận ASEAN để đẩy nhanh quyết định an ninh."},{"key":"C","text":"Ưu tiên liên kết song phương nước lớn ngoài khối thay vì nội khối."},{"key":"D","text":"Chủ động chuyển đổi số, kinh tế xanh và giữ vai trò trung tâm ASEAN."}],"answer":"D"},{"id":"p1_q6","number":6,"question":"Sự kiện nào sau đây đã tạo ra thời cơ khách quan thuận lợi cho nhân dân Việt Nam vùng lên giành chính quyền vào tháng 8-1945?","options":[{"key":"A","text":"Quân đội Trung Hoa Dân quốc vào miền Bắc Việt Nam giải giáp."},{"key":"B","text":"Thực dân Pháp bắt đầu quay trở lại xâm lược Nam Bộ Việt Nam."},{"key":"C","text":"Phát xít Đức kí văn kiện đầu hàng quân Đồng minh tại Béc-lin."},{"key":"D","text":"Quân phiệt Nhật Bản tuyên bố đầu hàng Đồng minh không điều kiện."}],"answer":"D"},{"id":"p1_q7","number":7,"question":"Bốn tỉnh giành được chính quyền ở tỉnh lị sớm nhất trong Tổng khởi nghĩa tháng Tám năm 1945 là","options":[{"key":"A","text":"Hà Nội, Huế, Sài Gòn và Thanh Hoá."},{"key":"B","text":"Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam."},{"key":"C","text":"Nam Định, Ninh Bình, Nghệ An và Quảng Bình."},{"key":"D","text":"Thái Nguyên, Tuyên Quang, Cao Bằng và Lạng Sơn."}],"answer":"B"},{"id":"p1_q8","number":8,"question":"Ngày 2-9-1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đã thay mặt Chính phủ lâm thời đọc văn kiện lịch sử nào sau đây?","options":[{"key":"A","text":"Tuyên ngôn Độc lập."},{"key":"B","text":"Chỉ thị Toàn dân kháng chiến."},{"key":"C","text":"Cương lĩnh chính trị đầu tiên."},{"key":"D","text":"Lời kêu gọi toàn quốc kháng chiến."}],"answer":"A"},{"id":"p1_q9","number":9,"question":"Cách mạng tháng Tám năm 1945 ở Việt Nam có đặc điểm nổi bật nào sau đây về hình thái phát triển?","options":[{"key":"A","text":"Bùng nổ đồng loạt ở các đô thị lớn rồi mới lan về vùng nông thôn."},{"key":"B","text":"Chỉ dùng đấu tranh vũ trang thuần tuý để đánh bại kẻ thù xâm lược."},{"key":"C","text":"Đi từ khởi nghĩa từng phần tiến lên tổng khởi nghĩa khi có thời cơ."},{"key":"D","text":"Diễn ra khi lực lượng vũ trang ba thứ quân đã phát triển hoàn chỉnh."}],"answer":"C"},{"id":"p1_q10","number":10,"question":"Nguyên nhân chủ quan giữ vai trò quyết định nhất đưa tới thắng lợi của Cách mạng tháng Tám năm 1945 là","options":[{"key":"A","text":"tinh thần đoàn kết chiến đấu của nhân dân ba nước Đông Dương."},{"key":"B","text":"chiến thắng của quân Đồng minh với phát xít ở châu Âu, châu Á."},{"key":"C","text":"sự giúp đỡ trực tiếp vũ khí, cố vấn của các nước xã hội chủ nghĩa."},{"key":"D","text":"sự lãnh đạo sáng suốt của Đảng Cộng sản Đông Dương và Hồ Chí Minh."}],"answer":"D"},{"id":"p1_q11","number":11,"question":"Nghệ thuật chỉ đạo khởi nghĩa của Đảng Cộng sản Đông Dương trong Cách mạng tháng Tám năm 1945 được thể hiện rõ nét qua việc","options":[{"key":"A","text":"thương lượng với chính phủ Trần Trọng Kim để chuyển giao hoà bình."},{"key":"B","text":"tập trung lực lượng vũ trang đánh đồn binh Nhật ở biên giới phía Bắc."},{"key":"C","text":"xác định đúng lúc Nhật đầu hàng và quân Đồng minh chưa vào Đông Dương."},{"key":"D","text":"chờ quân Đồng minh vào giải giáp quân Nhật rồi mới phát động khởi nghĩa."}],"answer":"C"},{"id":"p1_q12","number":12,"question":"Bài học kinh nghiệm về nắm bắt thời cơ từ Cách mạng tháng Tám năm 1945 có giá trị vận dụng như thế nào đối với công cuộc xây dựng và bảo vệ Tổ quốc hiện nay?","options":[{"key":"A","text":"Chủ động dự báo tình hình, tận dụng thành tựu hội nhập để phát triển."},{"key":"B","text":"Chỉ phát triển nội lực trong nước, hạn chế tham gia tổ chức đa phương."},{"key":"C","text":"Ưu tiên giải quyết tranh chấp chủ quyền bằng quân sự khi có điều kiện."},{"key":"D","text":"Chờ chuyển biến thuận lợi của kinh tế thế giới rồi mới cải cách trong nước."}],"answer":"A"},{"id":"p1_q13","number":13,"question":"Chiến dịch Việt Bắc thu – đông năm 1947 của quân dân Việt Nam đánh bại kế hoạch nào của thực dân Pháp?","options":[{"key":"A","text":"Kế hoạch quân sự Na-va."},{"key":"B","text":"Kế hoạch quân sự Rơ-ve."},{"key":"C","text":"Kế hoạch Đờ Lát đơ Tát-xi-nhi."},{"key":"D","text":"Kế hoạch “đánh nhanh, thắng nhanh”."}],"answer":"D"},{"id":"p1_q14","number":14,"question":"Thắng lợi quân sự nào của quân dân Việt Nam đã khai thông được con đường liên lạc giữa cách mạng Việt Nam với các nước xã hội chủ nghĩa?","options":[{"key":"A","text":"Chiến dịch Việt Bắc thu – đông năm 1947."},{"key":"B","text":"Chiến dịch Biên giới thu – đông năm 1950."},{"key":"C","text":"Chiến dịch Hoà Bình đông – xuân 1951 – 1952."},{"key":"D","text":"Cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16."}],"answer":"B"},{"id":"p1_q15","number":15,"question":"Cuộc Tiến công chiến lược Đông – Xuân 1953 – 1954 đã bước đầu làm phá sản kế hoạch nào của Pháp?","options":[{"key":"A","text":"Kế hoạch quân sự Na-va."},{"key":"B","text":"Kế hoạch quân sự Rơ-ve."},{"key":"C","text":"Kế hoạch Đờ Lát đơ Tát-xi-nhi."},{"key":"D","text":"Kế hoạch “đánh nhanh, thắng nhanh”."}],"answer":"A"},{"id":"p1_q16","number":16,"question":"Điểm khác biệt cơ bản về mục đích mở Chiến dịch Biên giới thu – đông năm 1950 so với Chiến dịch Việt Bắc thu – đông năm 1947 của quân dân Việt Nam là","options":[{"key":"A","text":"phản công tiêu diệt toàn bộ quân đội viễn chinh Pháp ở Đông Dương."},{"key":"B","text":"bảo vệ cơ quan đầu não kháng chiến, phá sản “đánh nhanh, thắng nhanh”."},{"key":"C","text":"tiêu diệt tập đoàn cứ điểm mạnh nhất của Pháp để kết thúc chiến tranh."},{"key":"D","text":"chủ động tiến công địch, mở rộng căn cứ địa, khai thông liên lạc quốc tế."}],"answer":"D"},{"id":"p1_q17","number":17,"question":"Chiến thắng lịch sử Điện Biên Phủ năm 1954 có tác động quyết định như thế nào đến cục diện cuộc kháng chiến chống thực dân Pháp?","options":[{"key":"A","text":"Giải phóng hoàn toàn hai miền Nam – Bắc, thống nhất về nhà nước."},{"key":"B","text":"Đưa cuộc kháng chiến của nhân dân ta từ phòng ngự sang tiến công."},{"key":"C","text":"Buộc đế quốc Mỹ chấm dứt hoàn toàn sự can thiệp, viện trợ cho Pháp."},{"key":"D","text":"Đập tan kế hoạch Na-va, tạo cơ sở đàm phán, kí Hiệp định Giơ-ne-vơ."}],"answer":"D"},{"id":"p1_q18","number":18,"question":"Đại hội đại biểu toàn quốc lần thứ II của Đảng Cộng sản Đông Dương (tháng 2-1951) có ý nghĩa lịch sử nào sau đây đối với cuộc kháng chiến chống Pháp?","options":[{"key":"A","text":"Hoàn chỉnh đường lối tiến hành đồng thời hai chiến lược ở hai miền."},{"key":"B","text":"Quyết định phát động Tổng khởi nghĩa giành chính quyền trên cả nước."},{"key":"C","text":"Đánh dấu bước phát triển mới về lãnh đạo, thúc đẩy kháng chiến tiến lên."},{"key":"D","text":"Đề ra chủ trương mở chiến dịch giải phóng miền Nam, thống nhất nước nhà."}],"answer":"C"},{"id":"p1_q19","number":19,"question":"Việc Đảng uỷ và Bộ Chỉ huy Chiến dịch Điện Biên Phủ quyết định chuyển phương châm tác chiến từ “đánh nhanh, thắng nhanh” sang “đánh chắc, tiến chắc” (1954) phản ánh","options":[{"key":"A","text":"tư duy quân sự linh hoạt, bám sát thực tiễn và bảo toàn lực lượng."},{"key":"B","text":"sự can thiệp trực tiếp của quân Đồng minh vào chiến trường Tây Bắc."},{"key":"C","text":"sự thay đổi mục tiêu chiến lược từ đánh bại Pháp sang hoà hoãn đàm phán."},{"key":"D","text":"tình trạng thiếu hụt nghiêm trọng vũ khí hạng nặng và lương thực của ta."}],"answer":"A"},{"id":"p1_q20","number":20,"question":"Nhận xét nào sau đây phản ánh đúng mối quan hệ giữa đấu tranh quân sự và đấu tranh ngoại giao trong cuộc kháng chiến chống thực dân Pháp (1945 – 1954)?","options":[{"key":"A","text":"Hiệp định Giơ-ne-vơ được kí chủ yếu nhờ thiện chí hoà bình của Pháp."},{"key":"B","text":"Đấu tranh quân sự và ngoại giao diễn ra song song nhưng độc lập nhau."},{"key":"C","text":"Đấu tranh ngoại giao luôn đi trước mở đường cho chiến dịch quân sự lớn."},{"key":"D","text":"Thắng lợi quân sự giữ vai trò quyết định, tạo thế mạnh trên bàn đàm phán."}],"answer":"D"},{"id":"p1_q21","number":21,"question":"Phong trào “Đồng khởi” (1959 – 1960) của quân và dân miền Nam diễn ra tiêu biểu nhất ở đâu?","options":[{"key":"A","text":"Bến Tre."},{"key":"B","text":"Tây Ninh."},{"key":"C","text":"Khánh Hoà."},{"key":"D","text":"Quảng Trị."}],"answer":"A"},{"id":"p1_q22","number":22,"question":"Chiến thắng quân sự nào sau đây của quân dân miền Nam đã mở ra khả năng đánh thắng Mỹ trong chiến lược “Chiến tranh cục bộ”?","options":[{"key":"A","text":"Chiến thắng Ấp Bắc (tháng 1-1963)."},{"key":"B","text":"Chiến thắng Bình Giã (tháng 12-1964)."},{"key":"C","text":"Chiến thắng Vạn Tường (tháng 8-1965)."},{"key":"D","text":"Chiến thắng Đường 14 – Phước Long (1975)."}],"answer":"C"},{"id":"p1_q23","number":23,"question":"Thắng lợi nào của quân dân miền Bắc cuối năm 1972 đã buộc chính quyền Mỹ phải tuyên bố ngừng hẳn các hoạt động chống phá miền Bắc và kí Hiệp định Pa-ri (1973)?","options":[{"key":"A","text":"Trận “Điện Biên Phủ trên không”."},{"key":"B","text":"Cuộc Tiến công chiến lược năm 1972."},{"key":"C","text":"Tổng tiến công và nổi dậy Xuân Mậu Thân."},{"key":"D","text":"Đánh bại chiến tranh phá hoại lần thứ nhất."}],"answer":"A"},{"id":"p1_q24","number":24,"question":"Chiến dịch nào sau đây đã kết thúc thắng lợi hoàn toàn cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam?","options":[{"key":"A","text":"Chiến dịch Tây Nguyên (tháng 3-1975)."},{"key":"B","text":"Chiến dịch Hồ Chí Minh (tháng 4-1975)."},{"key":"C","text":"Chiến dịch Huế – Đà Nẵng (tháng 3-1975)."},{"key":"D","text":"Chiến dịch Đường 9 – Nam Lào (năm 1971)."}],"answer":"B"},{"id":"p1_q25","number":25,"question":"Phong trào “Đồng khởi” (1959 – 1960) thắng lợi đã tạo ra bước ngoặt nào sau đây cho cách mạng miền Nam Việt Nam?","options":[{"key":"A","text":"Làm phá sản hoàn toàn chiến lược “Chiến tranh đặc biệt” của Mỹ."},{"key":"B","text":"Giải phóng hoàn toàn vùng nông thôn đồng bằng và đô thị miền Nam."},{"key":"C","text":"Chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang tiến công."},{"key":"D","text":"Buộc đế quốc Mỹ rút toàn bộ quân viễn chinh khỏi miền Nam Việt Nam."}],"answer":"C"},{"id":"p1_q26","number":26,"question":"Điểm tương đồng giữa chiến lược “Chiến tranh đặc biệt” (1961 – 1965) và “Việt Nam hoá chiến tranh” (1969 – 1973) của Mỹ ở miền Nam Việt Nam là đều","options":[{"key":"A","text":"tiến hành bằng lực lượng quân viễn chinh Mỹ trực tiếp chiến đấu."},{"key":"B","text":"sử dụng quân đội Sài Gòn làm lực lượng chủ yếu dưới cố vấn của Mỹ."},{"key":"C","text":"kết hợp tập kích đường không chiến lược bằng máy bay B-52 vào Hà Nội."},{"key":"D","text":"mở rộng chiến tranh xâm lược sang toàn bộ lãnh thổ Lào và Cam-pu-chia."}],"answer":"B"},{"id":"p1_q27","number":27,"question":"Hiệp định Pa-ri năm 1973 về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam có ý nghĩa lịch sử quan trọng nào sau đây?","options":[{"key":"A","text":"Chấm dứt hoàn toàn sự chia cắt đất nước sau Hiệp định Giơ-ne-vơ."},{"key":"B","text":"Tạo thời cơ chiến lược thuận lợi để giải phóng hoàn toàn miền Nam."},{"key":"C","text":"Hoàn thành triệt để nhiệm vụ “đánh cho Mỹ cút, đánh cho nguỵ nhào”."},{"key":"D","text":"Khôi phục quyền kiểm soát của Việt Nam Dân chủ Cộng hoà ở miền Nam."}],"answer":"B"},{"id":"p1_q28","number":28,"question":"Từ thắng lợi của Chiến dịch Đường 14 – Phước Long (cuối năm 1974 – đầu năm 1975), Bộ Chính trị Trung ương Đảng Lao động Việt Nam đã rút ra nhận định chiến lược quan trọng nào sau đây?","options":[{"key":"A","text":"Kéo dài kế hoạch giải phóng miền Nam đến năm 1977 để chuẩn bị thêm."},{"key":"B","text":"Quân đội Sài Gòn suy yếu nghiêm trọng, khả năng Mỹ can thiệp lại ít."},{"key":"C","text":"Chuyển trọng tâm tiến công từ Tây Nguyên xuống đồng bằng sông Cửu Long."},{"key":"D","text":"Tạm dừng tiến công quân sự để tập trung đấu tranh thi hành Hiệp định Pa-ri."}],"answer":"B"},{"id":"p1_q29","number":29,"question":"Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975) của nhân dân Việt Nam mang tầm vóc quốc tế và tính thời đại sâu sắc vì đã","options":[{"key":"A","text":"giúp Việt Nam trở thành cường quốc kinh tế và quân sự hàng đầu châu Á."},{"key":"B","text":"làm sụp đổ hoàn toàn hệ thống thuộc địa kiểu cũ của phương Tây ở châu Á."},{"key":"C","text":"giáng đòn mạnh vào chủ nghĩa đế quốc, cổ vũ phong trào giải phóng dân tộc."},{"key":"D","text":"chấm dứt hoàn toàn tình trạng đối đầu giữa hai phe tư bản và xã hội chủ nghĩa."}],"answer":"C"},{"id":"p1_q30","number":30,"question":"Ngay sau Đại thắng mùa Xuân năm 1975, tập đoàn Pôn Pốt – Iêng Xa-ri ở Cam-pu-chia đã có hành động nào sau đây đối với Việt Nam?","options":[{"key":"A","text":"Tiến hành khiêu khích, lấn chiếm lãnh thổ dọc biên giới Tây Nam."},{"key":"B","text":"Kí hiệp ước hữu nghị và hợp tác toàn diện với Chính phủ Việt Nam."},{"key":"C","text":"Mở các cuộc tiến công quy mô lớn vào biên giới phía Bắc Việt Nam."},{"key":"D","text":"Đề nghị Việt Nam đưa quân tình nguyện sang giúp xây dựng kinh tế."}],"answer":"A"},{"id":"p1_q31","number":31,"question":"Tháng 2-1979, quân dân Việt Nam đã anh dũng chiến đấu bảo vệ chủ quyền lãnh thổ của Tổ quốc ở khu vực nào sau đây?","options":[{"key":"A","text":"Quần đảo Trường Sa thuộc tỉnh Khánh Hoà."},{"key":"B","text":"Vùng biển và thềm lục địa phía Nam Việt Nam."},{"key":"C","text":"Tuyến biên giới Tây Nam (Tây Ninh đến Kiên Giang)."},{"key":"D","text":"Tuyến biên giới phía Bắc (Quảng Ninh đến Lai Châu)."}],"answer":"D"},{"id":"p1_q32","number":32,"question":"Tháng 3-1988, cán bộ, chiến sĩ Hải quân nhân dân Việt Nam đã anh dũng hi sinh để bảo vệ chủ quyền biển, đảo của Tổ quốc tại địa điểm nào sau đây?","options":[{"key":"A","text":"Đảo Cồn Cỏ."},{"key":"B","text":"Đảo Gạc Ma."},{"key":"C","text":"Đảo Phú Quốc."},{"key":"D","text":"Đảo Bạch Long Vĩ."}],"answer":"B"},{"id":"p1_q33","number":33,"question":"Cuộc chiến đấu bảo vệ biên giới Tây Nam (1975 – 1979) và giúp nhân dân Cam-pu-chia thoát khỏi nạn diệt chủng của quân dân Việt Nam mang tính chất chính nghĩa vì","options":[{"key":"A","text":"nhằm mục đích sáp nhập lãnh thổ Cam-pu-chia vào Việt Nam."},{"key":"B","text":"thực hiện quyền tự vệ chính đáng và nghĩa vụ quốc tế cao cả."},{"key":"C","text":"thực hiện theo sự uỷ nhiệm quân sự của tổ chức Liên hợp quốc."},{"key":"D","text":"nhằm mở rộng phạm vi ảnh hưởng chính trị ở khu vực Đông Nam Á."}],"answer":"B"},{"id":"p1_q34","number":34,"question":"Trong giai đoạn hiện nay, Đảng và Nhà nước Việt Nam chủ trương bảo vệ chủ quyền biển, đảo ở Biển Đông dựa trên cơ sở pháp lí quốc tế quan trọng nào sau đây?","options":[{"key":"A","text":"Tuyên bố Băng Cốc năm 1967 về thành lập Hiệp hội ASEAN."},{"key":"B","text":"Công ước Liên hợp quốc về Luật Biển năm 1982 (UNCLOS 1982)."},{"key":"C","text":"Hiệp định Pa-ri năm 1973 về chấm dứt chiến tranh ở Việt Nam."},{"key":"D","text":"Hiệp định Giơ-ne-vơ năm 1954 về đình chỉ chiến sự Đông Dương."}],"answer":"B"},{"id":"p1_q35","number":35,"question":"Bài học kinh nghiệm xuyên suốt từ các cuộc kháng chiến bảo vệ Tổ quốc (từ năm 1945 đến nay) được Đảng Cộng sản Việt Nam vận dụng trong xây dựng nền quốc phòng toàn dân hiện nay là","options":[{"key":"A","text":"kết hợp sức mạnh dân tộc với sức mạnh thời đại, phát huy đại đoàn kết."},{"key":"B","text":"tập trung ngân sách cho quốc phòng và tạm hoãn các chương trình an sinh."},{"key":"C","text":"tham gia liên minh quân sự khu vực nhằm tạo thế cân bằng với các nước lớn."},{"key":"D","text":"chỉ dựa vào quân đội chính quy xử lí các tình huống an ninh phi truyền thống."}],"answer":"A"},{"id":"p1_q36","number":36,"question":"Nhận định nào sau đây phản ánh đúng giá trị của nghệ thuật “lấy nhỏ thắng lớn, lấy ít địch nhiều” trong các cuộc kháng chiến bảo vệ Tổ quốc của nhân dân Việt Nam từ năm 1945 đến nay?","options":[{"key":"A","text":"Tránh mọi đàm phán ngoại giao cho đến khi tiêu diệt hoàn toàn đối phương."},{"key":"B","text":"Bỏ qua yếu tố trang bị vũ khí kĩ thuật để chỉ dựa vào tinh thần chiến đấu."},{"key":"C","text":"Luôn chủ động mở trận quyết chiến chiến lược ngay từ đầu cuộc chiến tranh."},{"key":"D","text":"Phát huy sức mạnh tổng hợp của chiến tranh nhân dân và nghệ thuật quân sự."}],"answer":"D"}]},{"id":"part_2","title":"Phần II. Câu trắc nghiệm dạng chùm – đọc hiểu tư liệu","type":"reading_comprehension","groups":[{"id":"p2_group1","number":1,"title":"Cộng đồng ASEAN","passage":"Cộng đồng ASEAN được chính thức thành lập vào ngày 31-12-2015 trên cơ sở ba trụ \ncột: Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hoá – \nXã hội (ASCC), hoạt động theo Hiến chương ASEAN. Mục tiêu tổng quát của Cộng đồng \nASEAN là xây dựng một cộng đồng gắn kết và tương trợ lẫn nhau, hướng tới hoà bình, ổn định, \nthịnh vượng chung và nâng cao vai trò trung tâm của ASEAN ở khu vực.","source":"(Tổng hợp từ SGK Lịch sử 12 – Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tr. 33 – 35)","questions":[{"id":"p2_g1_q1","number":1,"question":"Theo đoạn tư liệu, cơ sở pháp lí hoạt động của Cộng đồng ASEAN là văn kiện nào?","options":[{"key":"A","text":"Hiệp ước Ba-li."},{"key":"B","text":"Hiến chương ASEAN."},{"key":"C","text":"Tuyên bố Băng Cốc."},{"key":"D","text":"Tầm nhìn ASEAN 2020."}],"answer":"B"},{"id":"p2_g1_q2","number":2,"question":"Vì sao Cộng đồng ASEAN xây dựng đồng thời cả ba trụ cột Chính trị – An ninh, Kinh tế và Văn hoá – Xã hội?","options":[{"key":"A","text":"Xoá bỏ mọi đặc thù văn hoá, ngôn ngữ riêng của từng nước."},{"key":"B","text":"Thay thế hoàn toàn vai trò quản lí của chính phủ các nước."},{"key":"C","text":"Biến ASEAN thành khối quân sự thống nhất có quyền can thiệp."},{"key":"D","text":"Tạo sự liên kết toàn diện, giữ ổn định và phát triển hài hoà."}],"answer":"D"},{"id":"p2_g1_q3","number":3,"question":"Đặc điểm “gắn kết và tương trợ lẫn nhau” của Cộng đồng ASEAN thể hiện rõ nhất ở khía cạnh nào?","options":[{"key":"A","text":"Hạn chế hợp tác ngoài khu vực nhằm khép kín thị trường nội khối."},{"key":"B","text":"Hỗ trợ lẫn nhau thu hẹp khoảng cách phát triển, ứng phó thách thức."},{"key":"C","text":"Áp đặt mô hình phát triển kinh tế – xã hội giống hệt nhau cho mọi nước."},{"key":"D","text":"Chia sẻ đồng đều ngân sách quốc phòng và thống nhất đối ngoại tuyệt đối."}],"answer":"B"}]},{"id":"p2_group2","number":2,"title":"Cách mạng tháng Tám năm 1945","passage":"Ngay từ đêm 13-8-1945, khi nhận được những thông tin về việc Nhật Bản sắp đầu \nhàng Đồng minh, Uỷ ban Khởi nghĩa toàn quốc được thành lập và ban bố Quân lệnh số 1, chính \nthức phát lệnh Tổng khởi nghĩa trong cả nước. Ngày 15-8-1945, Nhật hoàng tuyên bố đầu hàng \nĐồng minh không điều kiện, thời cơ “ngàn năm có một” cho cách mạng Việt Nam đã xuất hiện. \nNgày 19-8-1945, khởi nghĩa giành chính quyền thắng lợi ở Hà Nội; tiếp đó thắng lợi ở Huế (23-8-\n1945) và Sài Gòn (25-8-1945). Ngày 2-9-1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh \nđọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hoà.","source":"(Tổng hợp từ SGK Lịch sử 12 – Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tr. 39 – 41)","questions":[{"id":"p2_g2_q1","number":1,"question":"Theo đoạn tư liệu, cơ quan nào đã ban bố Quân lệnh số 1 phát lệnh Tổng khởi nghĩa trong cả nước?","options":[{"key":"A","text":"Quân uỷ Trung ương Đảng."},{"key":"B","text":"Chính phủ lâm thời Việt Nam."},{"key":"C","text":"Uỷ ban Khởi nghĩa toàn quốc."},{"key":"D","text":"Mặt trận Việt Minh Trung ương."}],"answer":"C"},{"id":"p2_g2_q2","number":2,"question":"Thắng lợi giành chính quyền ở các trung tâm lớn như Hà Nội, Huế, Sài Gòn trong tháng 8- 1945 có tác động như thế nào đến phong trào cả nước?","options":[{"key":"A","text":"Chấm dứt hoàn toàn mọi hoạt động chống phá của thế lực ngoại xâm."},{"key":"B","text":"Cổ vũ mạnh mẽ, thúc đẩy nhanh giành chính quyền ở các địa phương."},{"key":"C","text":"Biến cách mạng giải phóng dân tộc thành cách mạng xã hội chủ nghĩa."},{"key":"D","text":"Khiến các địa phương dừng khởi nghĩa để chờ quyết định Liên hợp quốc."}],"answer":"B"},{"id":"p2_g2_q3","number":3,"question":"Sự kiện Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập ngày 2-9-1945 khẳng định ý nghĩa nào sau đây?","options":[{"key":"A","text":"Kết thúc hoàn toàn cuộc đấu tranh bảo vệ độc lập dân tộc của Việt Nam."},{"key":"B","text":"Xoá bỏ mọi tàn dư phong kiến và hoàn thành cải cách ruộng đất toàn quốc."},{"key":"C","text":"Đưa Việt Nam trở thành thành viên chính thức các tổ chức kinh tế khu vực."},{"key":"D","text":"Chấm dứt ách thống trị thực dân, phát xít, quân chủ; mở kỉ nguyên độc lập."}],"answer":"D"}]},{"id":"p2_group3","number":3,"title":"Kháng chiến chống thực dân Pháp (1947 – 1950)","passage":"Trong kháng chiến chống thực dân Pháp (1945 – 1954), Chiến dịch Việt Bắc thu – \nđông năm 1947 đã làm thất bại kế hoạch “đánh nhanh, thắng nhanh” của Pháp, bảo vệ an toàn cơ \nquan đầu não kháng chiến. Đến thu – đông năm 1950, quân dân ta mở Chiến dịch Biên giới nhằm \ntiêu diệt một bộ phận sinh lực địch, khai thông đường liên lạc quốc tế và mở rộng căn cứ địa Việt \nBắc, đưa cuộc kháng chiến giành quyền chủ động trên chiến trường chính.","source":"(Tổng hợp từ SGK Lịch sử 12 – Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tr. 46 – 48)","questions":[{"id":"p2_g3_q1","number":1,"question":"Theo đoạn tư liệu, Chiến dịch Việt Bắc thu – đông năm 1947 đã làm thất bại kế hoạch nào của thực dân Pháp?","options":[{"key":"A","text":"Kế hoạch quân sự Na-va."},{"key":"B","text":"Kế hoạch quân sự Rơ-ve."},{"key":"C","text":"Kế hoạch Đờ Lát đơ Tát-xi-nhi."},{"key":"D","text":"Kế hoạch “đánh nhanh, thắng nhanh”."}],"answer":"D"},{"id":"p2_g3_q2","number":2,"question":"Vì sao thắng lợi của Chiến dịch Việt Bắc thu – đông năm 1947 có ý nghĩa quan trọng đối với sự duy trì cuộc kháng chiến?","options":[{"key":"A","text":"Bảo vệ cơ quan đầu não, lực lượng chủ lực và giữ vững căn cứ địa."},{"key":"B","text":"Đưa quân đội ta giải phóng toàn bộ vùng đồng bằng và đô thị miền Nam."},{"key":"C","text":"Chấm dứt hoàn toàn sự can thiệp tài chính, vũ khí của Mỹ vào Đông Dương."},{"key":"D","text":"Buộc Pháp phải kí hiệp định công nhận nền độc lập hoàn toàn cho Việt Nam."}],"answer":"A"},{"id":"p2_g3_q3","number":3,"question":"Bước chuyển biến nổi bật của quân dân Việt Nam sau Chiến dịch Biên giới thu – đông năm 1950 là","options":[{"key":"A","text":"giành quyền chủ động tiến công trên chiến trường chính Bắc Bộ."},{"key":"B","text":"chuyển sang thế phòng ngự bị động để củng cố lực lượng du kích."},{"key":"C","text":"kết thúc hoàn toàn cuộc kháng chiến chống thực dân Pháp cả nước."},{"key":"D","text":"tiêu diệt hoàn toàn tập đoàn cứ điểm Điện Biên Phủ ở vùng Tây Bắc."}],"answer":"A"}]},{"id":"p2_group4","number":4,"title":"Chiến thắng Điện Biên Phủ và Hiệp định Giơ-ne-vơ năm 1954","passage":"Chiến dịch Điện Biên Phủ kết thúc thắng lợi vào chiều ngày 7-5-1954, tiêu diệt và bắt \nsống toàn bộ quân địch ở tập đoàn cứ điểm mạnh nhất Đông Dương. Thắng lợi này đã đập tan \nhoàn toàn kế hoạch Na-va của thực dân Pháp có sự can thiệp của Mỹ, tạo cơ sở thực lực quân sự \nquyết định cho phái đoàn Chính phủ Việt Nam Dân chủ Cộng hoà tại Hội nghị Giơ-ne-vơ. Ngày \n21-7-1954, Hiệp định Giơ-ne-vơ về đình chỉ chiến sự ở Việt Nam được kí kết; các nước tham dự \nHội nghị cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của ba nước Việt \nNam, Lào, Cam-pu-chia.","source":"(Tổng hợp từ SGK Lịch sử 12 – Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tr. 48 – 49)","questions":[{"id":"p2_g4_q1","number":1,"question":"Theo đoạn tư liệu, Chiến dịch Điện Biên Phủ kết thúc thắng lợi vào chiều ngày 7-5-1954 đã tiêu diệt và bắt sống toàn bộ quân địch ở tập đoàn cứ điểm mạnh nhất khu vực nào?","options":[{"key":"A","text":"Thượng Lào."},{"key":"B","text":"Tây Nguyên."},{"key":"C","text":"Đông Dương."},{"key":"D","text":"Cam-pu-chia."}],"answer":"C"},{"id":"p2_g4_q2","number":2,"question":"Vì sao thắng lợi ở Điện Biên Phủ được xem là “cơ sở thực lực quân sự quyết định” cho phái đoàn Việt Nam tại Hội nghị Giơ-ne-vơ?","options":[{"key":"A","text":"Vì tạo ưu thế áp đảo, buộc đối phương nhượng bộ trên bàn đàm phán."},{"key":"B","text":"Vì các nước tham dự đã thống nhất sẵn mọi điều khoản có lợi cho ta."},{"key":"C","text":"Vì hội nghị quốc tế chỉ quyết định theo số lượng đại biểu nước lớn."},{"key":"D","text":"Vì thực dân Pháp tuyên bố đầu hàng vô điều kiện trước khi khai mạc."}],"answer":"A"},{"id":"p2_g4_q3","number":3,"question":"Điểm tiến bộ nổi bật về phương diện pháp lí quốc tế của Hội nghị Giơ-ne-vơ năm 1954 đối với Việt Nam là","options":[{"key":"A","text":"chấm dứt hoàn toàn âm mưu can thiệp của Mỹ vào miền Nam Việt Nam."},{"key":"B","text":"thiết lập chế độ cộng hoà dân chủ trên toàn bán đảo Đông Dương ngay."},{"key":"C","text":"buộc Pháp công nhận độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ."},{"key":"D","text":"hoàn thành thống nhất đất nước về nhà nước trên cả hai miền Nam – Bắc."}],"answer":"C"}]},{"id":"p2_group5","number":5,"title":"Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975)","passage":"Trong cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975), phong trào “Đồng khởi” \n(1959 – 1960) đã chuyển cách mạng miền Nam sang thế tiến công. Cuộc Tổng tiến công và nổi \ndậy Xuân Mậu Thân năm 1968 buộc Mỹ phải “phi Mỹ hoá” chiến tranh và ngồi vào đàm phán ở \nPa-ri; cuối năm 1972, trận “Điện Biên Phủ trên không” góp phần buộc Mỹ kí Hiệp định Pa-ri \n(1973). Đỉnh cao là cuộc Tổng tiến công và nổi dậy Xuân 1975, kết thúc bằng Chiến dịch Hồ Chí \nMinh (26 đến 30-4-1975), giải phóng hoàn toàn miền Nam.","source":"(Tổng hợp từ SGK Lịch sử 12 – Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tr. 53 – 62)","questions":[{"id":"p2_g5_q1","number":1,"question":"Theo đoạn tư liệu, năm 1973 văn kiện nào sau đây được kí kết?","options":[{"key":"A","text":"Hiệp định Pa-ri."},{"key":"B","text":"Hiệp định Sơ bộ."},{"key":"C","text":"Hiệp định Giơ-ne-vơ."},{"key":"D","text":"Hiệp định Pa-tơ-nôt."}],"answer":"A"},{"id":"p2_g5_q2","number":2,"question":"Vì sao cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân năm 1968 được xem là đòn giáng mạnh vào chiến lược “Chiến tranh cục bộ” của Mỹ?","options":[{"key":"A","text":"Buộc quân Mỹ rút toàn bộ binh sĩ về nước ngay trong tháng 2-1968."},{"key":"B","text":"Khiến Mỹ từ bỏ hoàn toàn sử dụng không quân và hải quân ở hai miền."},{"key":"C","text":"Giải phóng hoàn toàn các tỉnh miền Nam, thống nhất đất nước năm 1968."},{"key":"D","text":"Làm lung lay ý chí xâm lược, buộc Mỹ thừa nhận thất bại, “phi Mỹ hoá”."}],"answer":"D"},{"id":"p2_g5_q3","number":3,"question":"Ý nghĩa bao trùm nhất của cuộc Tổng tiến công và nổi dậy Xuân 1975 đối với dân tộc Việt Nam là","options":[{"key":"A","text":"mở đầu thời kì đấu tranh chống thực dân Pháp xâm lược trên cả nước và giành độc lập."},{"key":"B","text":"đưa Việt Nam bước vào giai đoạn đấu tranh giành chính quyền từ tay phát xít Nhật Bản."},{"key":"C","text":"chấm dứt hoàn toàn mọi nhiệm vụ xây dựng, bảo vệ Tổ quốc của nhân dân ta trong thời bình."},{"key":"D","text":"giải phóng hoàn toàn miền Nam, thống nhất đất nước, kết thúc 30 năm chiến tranh giải phóng dân tộc và bảo vệ Tổ quốc."}],"answer":"D"}]}]},{"id":"part_3","title":"Phần III. Câu trắc nghiệm đúng/sai","type":"true_false","instruction":"Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn Đúng hoặc Sai.","questions":[{"id":"p3_q1","number":1,"passage":"Cộng đồng ASEAN được chính thức thành lập vào ngày 31-12-2015 trên cơ sở ba trụ cột gắn kết chặt chẽ và bổ trợ cho nhau là Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hoá – Xã hội (ASCC). Trong đó, Cộng đồng Kinh tế ASEAN (AEC) hướng tới mục tiêu xây dựng một khu vực kinh tế ổn định, thịnh vượng và có khả năng cạnh tranh cao, tạo ra một thị trường duy nhất và cơ sở sản xuất chung thống nhất. Theo Kế hoạch tổng thể xây dựng Cộng đồng Kinh tế ASEAN, khu vực sẽ thúc đẩy sự lưu chuyển tự do của hàng hoá, dịch vụ, đầu tư, dòng vốn được tự do hơn và sự di chuyển tự do của lao động có tay nghề giữa các quốc gia thành viên, qua đó đưa ASEAN hội nhập sâu rộng vào nền kinh tế toàn cầu.","source":"(Nguồn: SGK Lịch sử 12 – Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2024, tr. 33 – 35; Kế hoạch tổng thể xây dựng Cộng đồng Kinh tế ASEAN (AEC Blueprint 2025))","statements":[{"label":"a","text":"Cộng đồng Kinh tế ASEAN (AEC) là một trong ba trụ cột chính của Cộng đồng ASEAN.","answer":true},{"label":"b","text":"Cộng đồng Kinh tế ASEAN cho phép mọi lao động phổ thông di chuyển tự do không cần điều kiện giữa các nước.","answer":false},{"label":"c","text":"Việc hình thành thị trường duy nhất giúp tăng cường khả năng cạnh tranh của khu vực ASEAN trên thị trường toàn cầu.","answer":true},{"label":"d","text":"Gia nhập Cộng đồng Kinh tế ASEAN chỉ mang lại cơ hội mở rộng thị trường mà không tạo ra thách thức nào cho doanh nghiệp Việt Nam.","answer":false}]},{"id":"p3_q2","number":2,"passage":"Cộng đồng Văn hoá – Xã hội ASEAN (ASCC) được xây dựng nhằm mục tiêu tạo dựng một cộng đồng gắn kết về mặt xã hội, lấy con người làm trung tâm, có trách nhiệm xã hội và hướng tới xây dựng tình đoàn kết, thống nhất bền vững giữa các quốc gia thành viên và nhân dân ASEAN. Thông qua việc thúc đẩy hợp tác về giáo dục, y tế, khoa học – công nghệ, bảo vệ môi trường và an sinh xã hội, ASCC nỗ lực tạo dựng một bản sắc chung trên nền tảng tôn trọng sự đa dạng văn hoá của khu vực. Đồng thời, trụ cột này chú trọng nâng cao chất lượng cuộc sống của người dân, bảo đảm phát triển bền vững và thu hẹp khoảng cách phát triển giữa các nước thành viên trong khối.","source":"(Nguồn: SGK Lịch sử 12 – Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2024, tr. 34 – 35; Kế hoạch tổng thể Cộng đồng Văn hoá – Xã hội ASEAN 2025)","statements":[{"label":"a","text":"Cộng đồng Văn hoá – Xã hội ASEAN (ASCC) xác định con người là trung tâm của quá trình phát triển cộng đồng.","answer":true},{"label":"b","text":"Mục tiêu của Cộng đồng Văn hoá – Xã hội ASEAN chỉ tập trung vào lĩnh vực kinh tế thương mại và đầu tư nước ngoài.","answer":false},{"label":"c","text":"Việc thu hẹp khoảng cách phát triển giữa các nước thành viên góp phần củng cố sự đồng đều và bền vững của liên kết ASEAN.","answer":true},{"label":"d","text":"Từ mục tiêu của ASCC, học sinh và thế hệ trẻ Việt Nam góp phần xây dựng Cộng đồng ASEAN bằng cách tôn trọng sự đa dạng văn hoá và chủ động giao lưu, hợp tác khu vực.","answer":true}]},{"id":"p3_q3","number":3,"passage":"Đêm ngày 9-3-1945, quân phiệt Nhật tiến hành cuộc đảo chính lật đổ thực dân Pháp trên toàn cõi Đông Dương để độc chiếm khu vực này. Ngay trong đêm 9-3-1945, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã họp hội nghị mở rộng tại làng Đình Bảng (Từ Sơn, Bắc Ninh) dưới sự chủ trì của Tổng Bí thư Trường Chinh để đánh giá tình hình và đề ra chủ trương mới. Ngày 12-3-1945, Ban Thường vụ Trung ương Đảng ra Chỉ thị lịch sử “Nhật – Pháp bắn nhau và hành động của chúng ta”, xác định sau cuộc đảo chính, kẻ thù cụ thể, trước mắt và duy nhất của nhân dân Đông Dương là phát xít Nhật. Bản chỉ thị quyết định thay khẩu hiệu “Đánh đuổi phát xít Nhật – Pháp” bằng khẩu hiệu “Đánh đuổi phát xít Nhật”, đồng thời phát động một cao trào kháng Nhật cứu nước mạnh mẽ làm tiền đề cho cuộc Tổng khởi nghĩa giành chính quyền.","source":"(Tổng hợp và trích dẫn từ Đảng Cộng sản Việt Nam, Văn kiện Đảng toàn tập, Tập 7 (1940 – 1945), NXB Chính trị quốc gia, Hà Nội, 2000, tr. 364 – 370; SGK Lịch sử 12, tr. 39)","statements":[{"label":"a","text":"Chỉ thị “Nhật – Pháp bắn nhau và hành động của chúng ta” được Ban Thường vụ Trung ương Đảng ban hành vào tháng 3-1945.","answer":true},{"label":"b","text":"Bản chỉ thị xác định cả thực dân Pháp và phát xít Nhật đều là kẻ thù nguy hiểm nhất cần đánh đổ ngay.","answer":false},{"label":"c","text":"Cao trào kháng Nhật cứu nước có vai trò trực tiếp chuẩn bị về lực lượng và trận địa cho Tổng khởi nghĩa tháng Tám.","answer":true},{"label":"d","text":"Việc Đảng kịp thời thay đổi khẩu hiệu đấu tranh ngay sau cuộc đảo chính Nhật – Pháp thể hiện sự nhạy bén trong phân tích tình hình chính trị.","answer":true}]},{"id":"p3_q4","number":4,"passage":"Sau thắng lợi vang dội của cuộc Tổng khởi nghĩa tháng Tám năm 1945 giành chính quyền về tay nhân dân trên cả nước, ngày 2-9-1945, tại Quảng trường Ba Đình lịch sử (Hà Nội), trước cuộc mít tinh lớn của hàng chục vạn đồng bào, Chủ tịch Hồ Chí Minh đã thay mặt Chính phủ lâm thời trang trọng đọc bản Tuyên ngôn Độc lập. Mở đầu bản Tuyên ngôn, Người trích dẫn những chân lí bất hủ về quyền con người và quyền dân tộc trong Tuyên ngôn Độc lập năm 1776 của nước Mỹ và Tuyên ngôn Nhân quyền và Dân quyền năm 1791 của Cách mạng Pháp, đồng thời vạch trần tội ác của thực dân Pháp và phát xít Nhật. Kết thúc bản văn kiện lịch sử trọng đại ấy, Chủ tịch Hồ Chí Minh trịnh trọng tuyên bố trước quốc dân đồng bào và toàn thế giới: “Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã thành một nước tự do độc lập. Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy!","source":"(Tổng hợp và trích dẫn từ Hồ Chí Minh toàn tập, Tập 4 (1945 – 1946), NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 1 – 3)","statements":[{"label":"a","text":"Câu trích dẫn trong đoạn tư liệu trên nằm trong bản Tuyên ngôn Độc lập do Chủ tịch Hồ Chí Minh đọc tại Quảng trường Ba Đình.","answer":true},{"label":"b","text":"Bản Tuyên ngôn Độc lập được công bố trước khi nhân dân cả nước giành được chính quyền từ tay phát xít Nhật.","answer":false},{"label":"c","text":"Tuyên ngôn Độc lập không chỉ tuyên bố sự ra đời của Nhà nước mới mà còn khẳng định quyết tâm bảo vệ nền độc lập dân tộc.","answer":true},{"label":"d","text":"Khát vọng độc lập, tự do và ý chí bảo vệ chủ quyền trong bản Tuyên ngôn Độc lập vẫn giữ nguyên giá trị thời đại đối với thế hệ trẻ Việt Nam hiện nay.","answer":true}]},{"id":"p3_q5","number":5,"passage":"Sau khi kí Hiệp định Sơ bộ (6-3-1946) và Tạm ước (14-9-1946), thực dân Pháp liên tiếp bội ước, đẩy mạnh các hoạt động khiêu khích vũ trang ở Nam Bộ, Nam Trung Bộ, đánh chiếm Hải Phòng, Lạng Sơn và gây ra vụ thảm sát ở phố Hàng Bún (Hà Nội). Đến ngày 18-12-1946, thực dân Pháp gửi tối hậu thư đòi Chính phủ Việt Nam Dân chủ Cộng hoà phải giải tán lực lượng tự vệ chiến đấu và giao quyền kiểm soát thủ đô Hà Nội cho chúng. Trước tình thế không thể nhân nhượng thêm được nữa, đêm ngày 19-12-1946, Chủ tịch Hồ Chí Minh đã ra Lời kêu gọi toàn quốc kháng chiến, khẳng định đanh thép: “Chúng ta muốn hoà bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa! Không! Chúng ta thà hi sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ.","source":"(Tổng hợp và trích dẫn từ Hồ Chí Minh toàn tập, Tập 4 (1945 – 1946), NXB Chính trị quốc gia Sự thật, Hà Nội, 2011, tr. 534)","statements":[{"label":"a","text":"Lời kêu gọi toàn quốc kháng chiến được Chủ tịch Hồ Chí Minh phát đi vào ngày 19-12-1946.","answer":true},{"label":"b","text":"Cuộc kháng chiến toàn quốc chống thực dân Pháp bùng nổ do Chính phủ Việt Nam chủ động từ chối mọi giải pháp hoà bình.","answer":false},{"label":"c","text":"Đoạn tư liệu phản ánh rõ tính chất chính nghĩa và tinh thần quyết tâm chiến đấu bảo vệ độc lập của nhân dân Việt Nam.","answer":true},{"label":"d","text":"Đường lối kháng chiến chống Pháp được xác định ngay từ đầu là “đánh nhanh, thắng nhanh” để tránh tiêu hao lực lượng.","answer":false}]},{"id":"p3_q6","number":6,"passage":"Bước sang năm 1950, tình hình thế giới và trong nước có nhiều chuyển biến thuận lợi cho cuộc kháng chiến của nhân dân Việt Nam, trong khi thực dân Pháp lại tăng cường thực hiện kế hoạch Rơ-ve nhằm khoá chặt biên giới Việt – Trung và cô lập căn cứ địa Việt Bắc. Trước tình hình đó, tháng 6-1950, Ban Thường vụ Trung ương Đảng và Chính phủ quyết định chủ động mở Chiến dịch Biên giới thu – đông năm 1950 trên tuyến biên giới từ Cao Bằng đến Đình Lập. Chiến dịch được xác định nhằm ba mục tiêu chiến lược quan trọng: tiêu diệt một bộ phận quan trọng sinh lực địch, khai thông đường liên lạc giữa Việt Nam với Trung Quốc và các nước xã hội chủ nghĩa trên thế giới, đồng thời mở rộng và củng cố căn cứ địa Việt Bắc, tạo ra những thuận lợi mới để thúc đẩy cuộc kháng chiến tiến lên giành thắng lợi lớn hơn.","source":"(Tổng hợp và trích dẫn từ Đảng Cộng sản Việt Nam, Văn kiện Đảng toàn tập, Tập 11 (1950), NXB Chính trị quốc gia, Hà Nội, 2001, tr. 394 – 396)","statements":[{"label":"a","text":"Chiến dịch Biên giới thu – đông năm 1950 được mở ra nhằm khai thông đường liên lạc giữa Việt Nam với Trung Quốc và thế giới.","answer":true},{"label":"b","text":"Trong Chiến dịch Biên giới năm 1950, quân đội Việt Nam đã tiêu diệt hoàn toàn tập đoàn cứ điểm Điện Biên Phủ.","answer":false},{"label":"c","text":"Chiến dịch Biên giới năm 1950 là chiến dịch tiến công quy mô lớn đầu tiên của bộ đội chủ lực Việt Nam trong kháng chiến chống Pháp.","answer":true},{"label":"d","text":"Thắng lợi của Chiến dịch Biên giới năm 1950 đã làm phá sản hoàn toàn kế hoạch Na-va của thực dân Pháp và đế quốc Mỹ.","answer":false}]},{"id":"p3_q7","number":7,"passage":"Giữa năm 1953, được sự thoả thuận và viện trợ to lớn của đế quốc Mỹ, thực dân Pháp cử tướng Hăng-ri Na-va sang làm Tổng chỉ huy quân đội viễn chinh Pháp ở Đông Dương và đề ra kế hoạch quân sự Na-va nhằm giành thắng lợi quyết định trong vòng 18 tháng. Để chủ động đập tan âm mưu chiến lược mới của Pháp – Mỹ, cuối tháng 9-1953, Bộ Chính trị Ban Chấp hành Trung ương Đảng họp tại Tỉn Keo (Định Hoá, Thái Nguyên) dưới sự chủ trì của Chủ tịch Hồ Chí Minh và đề ra kế hoạch tác chiến Đông – Xuân 1953 – 1954. Bộ Chính trị xác định phương hướng chiến lược là tập trung lực lượng mở những cuộc tiến công lớn vào những hướng quan trọng về chiến lược mà địch tương đối yếu, thực hiện phương châm “tích cực, chủ động, cơ động, linh hoạt”, “đánh ăn chắc, tiến ăn chắc, chắc thắng thì đánh cho kì thắng, không chắc thắng thì kiên quyết không đánh”.","source":"(Tổng hợp và trích dẫn từ Bộ Quốc phòng – Viện Lịch sử quân sự Việt Nam, Lịch sử cuộc kháng chiến chống thực dân Pháp (1945 – 1954), Tập II, NXB Quân đội nhân dân, Hà Nội, 1994, tr. 365 – 368)","statements":[{"label":"a","text":"Phương châm tác chiến của quân đội Việt Nam trong Đông – Xuân 1953 – 1954 là “tích cực, chủ động, cơ động, linh hoạt”.","answer":true},{"label":"b","text":"Kế hoạch tác chiến Đông – Xuân 1953 – 1954 được Bộ Chính trị đề ra nhằm đối phó với chiến lược “Chiến tranh cục bộ” của Mỹ.","answer":false},{"label":"c","text":"Việc thực hiện phương châm “cơ động, linh hoạt” đã buộc khối quân cơ động của Pháp phải phân tán ra nhiều địa bàn chiến lược.","answer":true},{"label":"d","text":"Tư tưởng “chắc thắng thì đánh cho kì thắng” thể hiện tính khoa học, thận trọng trong nghệ thuật chỉ đạo chiến tranh cách mạng của Đảng.","answer":true}]},{"id":"p3_q8","number":8,"passage":"Trong những năm 1957 – 1959, chính quyền Ngô Đình Diệm được đế quốc Mỹ hậu thuẫn đã tăng cường chính sách “tố cộng, diệt cộng”, ban hành Luật 10/59 đặt những người cộng sản và yêu nước ra ngoài vòng pháp luật, gây tổn thất nặng nề cho lực lượng cách mạng miền Nam. Trước yêu cầu cấp bách của thực tiễn cách mạng miền Nam, tháng 1-1959, Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam họp tại Hà Nội và ra Nghị quyết lịch sử về đường lối cách mạng miền Nam. Hội nghị khẳng định ngoài con đường dùng bạo lực cách mạng, nhân dân miền Nam không có con đường nào khác, đồng thời xác định con đường cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền về tay nhân dân bằng con đường đấu tranh chính trị là chủ yếu, kết hợp với đấu tranh vũ trang đánh đổ quyền thống trị của đế quốc và phong kiến.","source":"(Tổng hợp và trích dẫn từ Đảng Cộng sản Việt Nam, Văn kiện Đảng toàn tập, Tập 20 (1959), NXB Chính trị quốc gia, Hà Nội, 2002, tr. 57 – 91)","statements":[{"label":"a","text":"Hội nghị Trung ương 15 (tháng 1-1959) chủ trương sử dụng bạo lực cách mạng để giành chính quyền ở miền Nam.","answer":true},{"label":"b","text":"Theo Nghị quyết 15, đấu tranh vũ trang giữ vai trò duy nhất và tuyệt đối trong phong trào cách mạng miền Nam.","answer":false},{"label":"c","text":"Nghị quyết 15 đã đáp ứng đúng nguyện vọng bức thiết của quần chúng nhân dân miền Nam trước sự đàn áp khốc liệt của Mỹ – Diệm.","answer":true},{"label":"d","text":"Từ thắng lợi của phong trào “Đồng khởi” (1959 – 1960), Mặt trận Dân tộc giải phóng miền Nam Việt Nam đã ra đời (ngày 20-12-1960).","answer":true}]},{"id":"p3_q9","number":9,"passage":"Trên cơ sở nhận định tương quan lực lượng có lợi cho cách mạng và mâu thuẫn nội bộ nước Mỹ trong năm bầu cử tổng thống, Tết Mậu Thân năm 1968, quân và dân miền Nam đã đồng loạt mở cuộc Tổng tiến công và nổi dậy trên toàn miền, trọng tâm là các đô thị lớn như Sài Gòn, Huế, Đà Nẵng. Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân năm 1968 đã giáng đòn bất ngờ, làm lung lay tận gốc ý chí xâm lược của quân viễn chinh Mỹ. Trước thất bại nặng nề đó, ngày 31-3-1968, Tổng thống Mỹ Giôn-xơn buộc phải tuyên bố “phi Mỹ hoá” chiến tranh xâm lược (tức thừa nhận sự thất bại của chiến lược “Chiến tranh cục bộ”), ngừng ném bom miền Bắc từ vĩ tuyến 20 trở ra, chấp nhận đến bàn đàm phán với Việt Nam tại Pa-ri, và đến ngày 1-11-1968 phải tuyên bố chấm dứt không điều kiện chiến tranh phá hoại miền Bắc.","source":"(Tổng hợp và trích dẫn từ Bộ Quốc phòng – Viện Lịch sử quân sự Việt Nam, Lịch sử cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975), Tập V, NXB Chính trị quốc gia, Hà Nội, 2001, tr. 245 – 250)","statements":[{"label":"a","text":"Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 đã buộc Mỹ phải chấm dứt không điều kiện chiến tranh phá hoại miền Bắc lần thứ nhất.","answer":true},{"label":"b","text":"Thắng lợi của Xuân Mậu Thân 1968 đã buộc Mỹ phải kí ngay Hiệp định Pa-ri và rút hết quân về nước.","answer":false},{"label":"c","text":"Cuộc Tổng tiến công Xuân Mậu Thân 1968 đã mở ra bước ngoặt của cuộc kháng chiến chống Mỹ, mở đầu cục diện “vừa đánh, vừa đàm”.","answer":true},{"label":"d","text":"Việc Mỹ tuyên bố “phi Mỹ hoá” chiến tranh chứng tỏ quân viễn chinh Mỹ không thể giành thắng lợi quân sự bằng sức mạnh áp đảo.","answer":true}]},{"id":"p3_q10","number":10,"passage":"Nắm vững thời cơ chiến lược sau Hiệp định Pa-ri và đặc biệt là sau chiến thắng Đường 14 – Phước Long đầu năm 1975, Bộ Chính trị Trung ương Đảng quyết định mở cuộc Tổng tiến công và nổi dậy Xuân 1975 với phương châm “thần tốc, táo bạo, bất ngờ, chắc thắng”. Cuộc Tổng tiến công và nổi dậy Xuân 1975 diễn ra trong gần hai tháng (từ ngày 4-3 đến ngày 30-4-1975) trải qua ba chiến dịch tiến công chiến lược lớn: Chiến dịch Tây Nguyên (4-3 đến 24-3-1975), Chiến dịch Huế – Đà Nẵng (21-3 đến 29-3-1975) và đỉnh cao là Chiến dịch Hồ Chí Minh lịch sử (26-4 đến 30-4-1975). Thắng lợi vĩ đại này đã giải phóng hoàn toàn miền Nam, kết thúc trọn vẹn 21 năm chiến đấu chống Mỹ, cứu nước và 30 năm chiến tranh giải phóng dân tộc, bảo vệ Tổ quốc từ sau Cách mạng tháng Tám năm 1945.","source":"(Tổng hợp và trích dẫn từ Võ Nguyên Giáp, Tổng hành dinh trong mùa Xuân toàn thắng, NXB Chính trị quốc gia Sự thật, Hà Nội, 2015, tr. 342 – 348)","statements":[{"label":"a","text":"Cuộc Tổng tiến công và nổi dậy Xuân 1975 trải qua ba chiến dịch lớn và kết thúc vào ngày 30- 4-1975.","answer":true},{"label":"b","text":"Chiến dịch Huế – Đà Nẵng là chiến dịch mở màn cho cuộc Tổng tiến công và nổi dậy Xuân 1975.","answer":false},{"label":"c","text":"Thắng lợi của Tổng tiến công Xuân 1975 đã hoàn thành sự nghiệp giải phóng dân tộc và mở ra kỉ nguyên mới cho lịch sử Việt Nam.","answer":true},{"label":"d","text":"Tốc độ thần tốc, táo bạo, bất ngờ trong Chiến dịch Hồ Chí Minh là bài học về phát huy sức mạnh tổng hợp và chớp thời cơ chiến lược.","answer":true}]},{"id":"p3_q11","number":11,"passage":"Sau Đại thắng mùa Xuân năm 1975, đất nước thống nhất đi lên chủ nghĩa xã hội nhưng nhân dân Việt Nam lại phải đối mặt với những thử thách nghiêm trọng về an ninh và chủ quyền lãnh thổ. Từ sau tháng 4-1975 đến nay, quân và dân Việt Nam đã anh dũng tiến hành cuộc chiến đấu bảo vệ biên giới Tây Nam (1975 – 1979) chống lại sự xâm lược của tập đoàn Pôn Pốt và làm nghĩa vụ quốc tế giúp nhân dân Cam-pu-chia thoát khỏi hoạ diệt chủng, cuộc chiến đấu bảo vệ biên giới phía Bắc (1979 – 1989), đồng thời kiên quyết đấu tranh bảo vệ chủ quyền biển, đảo thiêng liêng của Tổ quốc ở Biển Đông. Những thắng lợi to lớn đó đã bảo vệ vững chắc độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ quốc gia, đồng thời tạo môi trường hoà bình, ổn định để Việt Nam thực hiện công cuộc Đổi mới, xây dựng và phát triển đất nước.","source":"(Nguồn: SGK Lịch sử 12 – Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, 2024, tr. 68 – 74)","statements":[{"label":"a","text":"Từ sau tháng 4-1975, Việt Nam phải tiến hành cuộc chiến đấu bảo vệ Tổ quốc ở cả biên giới Tây Nam, biên giới phía Bắc và vùng biển, đảo.","answer":true},{"label":"b","text":"Sau chiến tranh bảo vệ biên giới (1979 – 1989), Việt Nam không còn phải đối mặt với bất kì thách thức nào về chủ quyền biển, đảo.","answer":false},{"label":"c","text":"Thắng lợi của công cuộc bảo vệ Tổ quốc từ sau năm 1975 tạo điều kiện tiên quyết để Việt Nam tiến hành công cuộc Đổi mới từ năm 1986.","answer":true},{"label":"d","text":"Bài học về “kết hợp đấu tranh quân sự, chính trị với ngoại giao” đòi hỏi Việt Nam hiện nay phải giải quyết mọi tranh chấp chủ quyền bằng biện pháp hoà bình, trên cơ sở luật pháp quốc tế.","answer":true}]}]}]};
-const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const txt=s=>esc(s).replace(/\s*\n\s*/g,' ');
-const WK='ls12_wrong';
-let wrong=new Set();
-try{wrong=new Set(JSON.parse(localStorage.getItem(WK)||'[]'))}catch(e){}
-let okset=new Set();try{okset=new Set(JSON.parse(localStorage.getItem('ls12_ok')||'[]'))}catch(e){}
-const saveWrong=()=>{try{localStorage.setItem(WK,JSON.stringify([...wrong]));localStorage.setItem('ls12_ok',JSON.stringify([...okset]))}catch(e){}};
-
-// Flatten data
-const ITEMS=[];
-DATA.sections.forEach(s=>{
-  if(s.type==='multiple_choice')s.questions.forEach(q=>ITEMS.push({id:q.id,part:1,kind:'mcq',q:q.question,opts:q.options,ans:q.answer,tag:'Câu '+q.number}));
-  else if(s.type==='reading_comprehension')s.groups.forEach(g=>g.questions.forEach(q=>ITEMS.push({id:q.id,part:2,grp:g.id,kind:'mcq',q:q.question,opts:q.options,ans:q.answer,pass:g.passage,src:g.source,gt:'Chùm '+g.number+': '+g.title,tag:'Chùm '+g.number+' · câu '+q.number})));
-  else s.questions.forEach(q=>ITEMS.push({id:q.id,part:3,kind:'tf',pass:q.passage,src:q.source,sts:q.statements,tag:'Câu '+q.number,q:'Chọn Đúng hoặc Sai cho từng ý'}));
-});
-const cnt=p=>ITEMS.filter(i=>i.part===p).length;
-const cfg={mode:'practice',shuffle:false};
-let S=null;
-
-const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function order(list){
-  if(!cfg.shuffle)return list;
-  // keep passage groups together
-  const bl=[];list.forEach(i=>{const k=i.grp||i.id;let b=bl.find(x=>x.k===k);if(!b)bl.push(b={k,it:[]});b.it.push(i)});
-  return shuffle(bl).flatMap(b=>b.it);
-}
-function start(list){
-  S={items:order(list),ans:{},idx:0,done:false,streak:0,best:0,nav:matchMedia('(min-width:1000px)').matches};
-  render();window.scrollTo(0,0);
-}
-const tfAns=(it)=>S.ans[it.id]||(S.ans[it.id]={});
-const answered=it=>it.kind==='mcq'?!!S.ans[it.id]:it.sts.every(s=>tfAns(it)[s.label]!==undefined);
-const score=it=>it.kind==='mcq'?(S.ans[it.id]===it.ans?1:0):it.sts.filter(s=>tfAns(it)[s.label]===s.answer).length/4;
-const full=it=>score(it)===1;
-const reveal=it=>S.done||cfg.mode==='practice'&&answered(it);
-
-function home(){
-  const wc=p=>ITEMS.filter(i=>wrong.has(i.id)&&(p===0||i.part===p)).length,W=wc(0),okc=p=>ITEMS.filter(i=>okset.has(i.id)&&(p===0||i.part===p)).length;
-  return `<div class="hm"><div class="hero"><i class="drum"></i><button class="tg" data-a="theme" aria-label="Đổi giao diện sáng hoặc tối">◐</button><div><span class="seal">史</span><h1>Lịch sử 12</h1>
-  <p>Đề cương ôn tập cuối học kì I, năm học ${esc(DATA.metadata.school_year)}. ${ITEMS.length} câu có đáp án, chọn phần muốn ôn.</p>
-  <span class="pill"><span>Đã làm đúng ${okc(0)}/${ITEMS.length}</span><i><u style="width:${okc(0)/ITEMS.length*100}%"></u></i></span></div>
-  <button class="btn cta" data-a="part" data-p="0">Làm cả đề<small>${ITEMS.length} câu</small></button><div class="mq" aria-hidden="true"><div>${MQ}${MQ}</div></div><i class="zz"></i></div>
-  <div class="parts">
-  ${[[1,'Phần I','Trắc nghiệm nhiều phương án lựa chọn'],[2,'Phần II','Câu chùm, đọc hiểu tư liệu'],[3,'Phần III','Đúng / Sai theo từng ý']].map(([p,a,b],ix)=>`<button class="part" style="--i:${ix}" data-a="part" data-p="${p}"><span class="seal">${p}</span><span><b>${a}</b><small>${b}</small></span><span class="n"><span class="cu" data-v="${cnt(p)}">${cnt(p)}</span><small>câu, đúng ${okc(p)}</small></span><em class="rn">${'I'.repeat(p)}</em><span class="pg"><i style="width:${okc(p)/cnt(p)*100}%"></i></span></button>`).join('')}
-  </div>
-  <div class="below"><div class="box set"><h3>Cách làm bài</h3>
-   <div class="tiles"><button class="tile" data-a="mode" data-v="practice" aria-pressed="${cfg.mode==='practice'}"><b>Luyện tập</b><small>Chọn xong biết đúng sai ngay, tính chuỗi đúng liên tiếp</small></button>
-   <button class="tile" data-a="mode" data-v="exam" aria-pressed="${cfg.mode==='exam'}"><b>Thi thử</b><small>Làm hết rồi nộp bài mới chấm điểm</small></button></div>
-   <button class="sw" role="switch" aria-checked="${cfg.shuffle}" data-a="shuf" data-v="${cfg.shuffle?0:1}"><span><b>Trộn thứ tự câu</b><small>Câu chùm vẫn đi liền nhau</small></span><i></i></button></div>
-  <div class="box wr"><h3>Câu đã sai${W?` <span class="badge">${W}</span>`:''}</h3>
-   ${W?`<p class="empty">Làm đúng lại thì câu sẽ tự rời khỏi danh sách.</p>
-   <div class="row" style="align-items:center"><button class="btn seal-b" data-a="wrong" data-p="0">Làm lại tất cả (${W})</button>
-   ${[1,2,3].map(p=>wc(p)?`<button class="btn ghost" data-a="wrong" data-p="${p}">Phần ${'I'.repeat(p)} (${wc(p)})</button>`:'').join('')}
-   <button class="link" data-a="clearwrong">Xoá danh sách</button></div>`
-   :`<p class="empty" style="margin:6px 0 14px">Chưa có câu nào. Câu làm sai sẽ tự được lưu ở đây để m ôn lại.</p>`}
-  </div></div></div>`;
-}
-function sec(it,i){
-  const r=reveal(it),a=S.ans[it.id];
-  let h=`<section class="qs rv" id="q-${it.id}"><div class="qhead"><span class="seal">${i+1}</span><div><p class="tag">${esc(it.tag)}</p><h2>${txt(it.q)}</h2></div></div>`;
-  if(it.kind==='tf')h+=`<blockquote class="pass" style="margin-inline:0">${txt(it.pass)}<cite>${txt(it.src||'')}</cite></blockquote>`;
-  if(it.kind==='mcq'){
-    h+=it.opts.map(o=>{
-      let c='ch';
-      if(r){if(o.key===it.ans)c+=' ok';else if(o.key===a)c+=' bad'}else if(o.key===a)c+=' sel';
-      if(S.last&&S.last.id===it.id)c+=' fresh';
-      return `<button class="${c}" data-a="pick" data-id="${it.id}" data-k="${o.key}" ${r?'disabled':''}><span class="k">${o.key}</span><span>${txt(o.text)}</span></button>`}).join('');
-    if(r)h+=`<p class="fb ${a===it.ans?'ok':'bad'}">${a===it.ans?'Chính xác.':(a?'Chưa đúng. Đáp án là '+it.ans+'.':'Chưa trả lời. Đáp án là '+it.ans+'.')}</p>`;
-  }else{
-    const t=tfAns(it);
-    h+=it.sts.map(s=>{
-      const v=t[s.label],done=r||(cfg.mode==='practice'&&v!==undefined);
-      const bt=val=>{let c='';if(done){if(val===s.answer)c='ok';else if(val===v)c='bad'}else if(v===val)c='sel';if(S.last&&S.last.id===it.id&&S.last.k===s.label)c+=' fresh';
-        return `<button class="${c}" data-a="tf" data-id="${it.id}" data-l="${s.label}" data-v="${val}" ${done?'disabled':''}>${val?'Đúng':'Sai'}</button>`};
-      return `<div class="st ${done&&v!==undefined?(v===s.answer?'ok':'bad'):''}"><p><b>${s.label})</b>${txt(s.text)}</p><div class="tf">${bt(true)}${bt(false)}</div>${done?`<p class="fb ${v===s.answer?'ok':'bad'}">${v===undefined?'Chưa chọn. ':v===s.answer?'Chính xác. ':'Chưa đúng. '}Đáp án: ${s.answer?'Đúng':'Sai'}.</p>`:''}</div>`}).join('');
-  }
-  return h+'</section>';
-}
-const PT=[['Phần I','Trắc nghiệm nhiều phương án lựa chọn'],['Phần II','Câu chùm, đọc hiểu tư liệu'],['Phần III','Đúng / Sai theo từng ý']];
-function hdr(){
-  const n=S.items.length,d=S.items.filter(answered).length,k=S.items.filter(i=>S.done?!full(i):answered(i)&&!full(i)).length;
-  return `<div class="r"><button class="link" data-a="home">‹ Thoát</button><button class="tg" data-a="theme" aria-label="Đổi giao diện sáng hoặc tối">◐</button><div class="bar"><i style="width:${d/n*100}%"></i></div><span class="meta">${d}/${n}</span><button class="btn seal-b${d===n&&!S.done?' ready':''}" data-a="finish">${S.done?'Xem kết quả':'Nộp bài'}</button></div>
-  ${k?`<button class="btn seal-b wb" data-a="redo">↻ Làm lại ${k} câu sai</button>`:''}
-  <div class="ring" style="--p:${d/n*100}"><span><b>${d}</b><small>/ ${n} câu</small></span></div>
-  <div class="combo ${S.streak>=2?'on':''}"><b>${S.streak}</b> câu đúng liên tiếp</div>
-  <details ${S.nav?'open':''}><summary>Danh sách câu · ${cfg.mode==='practice'?'Luyện tập':'Thi thử, chấm khi nộp bài'}</summary><div class="nav">${S.items.map((x,i)=>{
-    let c='';
-    if(S.done||(cfg.mode==='practice'&&answered(x)))c=S.done||answered(x)?(full(x)?'ok':'bad'):'';else if(answered(x))c='done';
-    return `<button class="${c}" data-a="go" data-i="${i}" aria-label="Câu ${i+1}">${i+1}</button>`}).join('')}</div><div class="hacts"><button class="link" data-a="restart">↻ Làm lại từ đầu</button>${k?`<button class="link" data-a="redo">Làm lại ${k} câu sai</button>`:''}</div></details>
-  <p class="keys"><kbd>A</kbd>–<kbd>D</kbd> chọn đáp án<br><kbd>↓</kbd> <kbd>↑</kbd> đổi câu</p>`;
-}
-function quiz(){
-  let h=`<div class="lay"><aside class="hdr" id="hdr">${hdr()}</aside><main>`,pp=0,pg=null;
-  S.items.forEach((it,i)=>{
-    if(it.part!==pp){pp=it.part;const c=S.items.filter(x=>x.part===pp).length;h+=`<h2 class="ph" data-r="${'I'.repeat(pp)}">${PT[pp-1][0]}<small>${PT[pp-1][1]}, ${c} câu</small></h2>`}
-    if(it.grp&&it.grp!==pg){pg=it.grp;h+=`<p class="gt" style="margin-top:8px">${esc(it.gt)}</p><blockquote class="pass" style="margin-inline:0">${txt(it.pass)}<cite>${txt(it.src||'')}</cite></blockquote>`}
-    if(!it.grp)pg=null;
-    h+=sec(it,i);
-  });
-  h+=`<div class="row"><button class="btn seal-b" data-a="finish">${S.done?'Xem kết quả':'Nộp bài'}</button></div></main></div>`;
-  return h;
-}
-function track(it){if(cfg.mode==='practice'&&answered(it)){if(full(it)){wrong.delete(it.id);okset.add(it.id)}else{wrong.add(it.id);okset.delete(it.id)}saveWrong();streak(full(it))}}
-function streak(ok){S.streak=ok?S.streak+1:0;S.best=Math.max(S.best,S.streak);if(ok&&[3,5,8,10,15,20,30].includes(S.streak))toast('Chuỗi '+S.streak+' câu đúng liên tiếp!')}
-function upd(it,good){
-  const wasA=document.getElementById('q-'+it.id).classList.contains('active');
-  const i=S.items.indexOf(it),el=document.getElementById('q-'+it.id);
-  el.outerHTML=sec(it,i);
-  const ne=document.getElementById('q-'+it.id);ne.classList.add('in');if(wasA)ne.classList.add('active');if(ao)ao.observe(ne);
-  const hd=document.getElementById('hdr'),bar=hd.querySelector('.bar i'),old=bar&&bar.style.width,oldp=hd.querySelector('.ring')&&hd.querySelector('.ring').style.getPropertyValue('--p');
-  hd.innerHTML=hdr();S.last=null;if(good)burstAt(it);
-  const nb=hd.querySelector('.bar i'),w=nb.style.width;
-  if(old){nb.style.width=old;requestAnimationFrame(()=>requestAnimationFrame(()=>{nb.style.width=w}))}
-  const rg=hd.querySelector('.ring');if(rg&&oldp){const np=rg.style.getPropertyValue('--p');rg.style.setProperty('--p',oldp);requestAnimationFrame(()=>requestAnimationFrame(()=>rg.style.setProperty('--p',np)))}
-}
-function jump(i){const el=document.getElementById('q-'+S.items[i].id);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})}
-function result(){
-  const n=S.items.length,pts=S.items.reduce((s,i)=>s+score(i),0),pc=Math.round(pts/n*100);
-  const un=S.items.filter(i=>!answered(i)).length;
-  const msg=pc>=85?'Rất vững, giữ phong độ này.':pc>=65?'Khá ổn, xem lại các câu sai là lên ngay.':pc>=40?'Cần ôn thêm, làm lại câu sai để nhớ lâu hơn.':'Đọc lại đề cương rồi thử lại nhé.';
-  const parts=[1,2,3].filter(p=>S.items.some(i=>i.part===p)).map(p=>{const l=S.items.filter(i=>i.part===p),w=l.filter(i=>!full(i)).length;return `<div class="pr"><span>Phần ${'I'.repeat(p)}</span><b>${l.reduce((s,i)=>s+score(i),0).toLocaleString('vi-VN',{maximumFractionDigits:2})} / ${l.length}</b><span class="acts"><button class="btn ghost sm" data-a="redopart" data-p="${p}">Làm lại phần này</button>${w?`<button class="btn seal-b sm" data-a="redowrong" data-p="${p}">Làm lại ${w} câu sai</button>`:''}</span></div>`}).join('');
-  const bad=S.items.map((x,i)=>[x,i]).filter(([x])=>!full(x));
-  return `<div class="top"><button class="link" data-a="home">‹ Trang chủ</button></div>
-  <div class="res"><i class="drum"></i><i class="zz"></i><span class="seal cu" data-v="${pc}" data-s="%">${pc}%</span><h2>${pts.toLocaleString('vi-VN',{maximumFractionDigits:2})} / ${n} điểm</h2><p>${msg}${un?` Còn ${un} câu chưa làm.`:''}${S.best>=3?` Chuỗi đúng dài nhất: ${S.best} câu.`:''}</p></div>
-  <div class="brk">${parts}</div>
-  <p class="empty">Câu Đúng/Sai tính theo tỉ lệ ý đúng (mỗi ý đúng được 1/4 câu).</p>
-  <div class="row" style="margin-bottom:22px">${bad.length?`<button class="btn seal-b" data-a="redo">Làm lại ${bad.length} câu sai</button>`:''}<button class="btn ghost" data-a="restart">Làm lại cả bài</button><button class="btn ghost" data-a="review">Xem lại bài</button><button class="btn ghost" data-a="home">Chọn phần khác</button></div>
-  ${bad.length?`<details><summary>Các câu cần xem lại (${bad.length})</summary><div class="nav">${bad.map(([x,i])=>`<button class="bad" data-a="go" data-i="${i}">${i+1}</button>`).join('')}</div></details>`:''}`;
-}
-
-const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'}):null;
-function observe(){if(ao){document.querySelectorAll('.qs').forEach(el=>ao.observe(el));if(!document.querySelector('.qs.active')){const f=document.querySelector('.qs');if(f)f.classList.add('active')}}
-  document.querySelectorAll('.rv:not(.in)').forEach(el=>{if(!io||RM)el.classList.add('in');else io.observe(el)})}
-function countUp(el){
-  const to=+el.dataset.v,s=el.dataset.s||'';if(RM)return;const t0=performance.now();
-  (function f(n){const k=Math.min(1,(n-t0)/800),e=1-Math.pow(1-k,3);el.textContent=Math.round(to*e)+s;if(k<1)requestAnimationFrame(f)})(t0);
-}
-function confetti(){
-  const s=document.querySelector('.res .seal');if(!s||+s.dataset.v<85||RM)return;
-  const box=document.createElement('div');box.className='cf';
-  for(let i=0;i<40;i++){const p=document.createElement('i');p.style.cssText=`--x:${Math.random()*100}vw;--d:${2+Math.random()*1.6}s;--w:${Math.random()*.6}s;--r:${Math.random()*720-360}deg;--c:${['var(--seal)','var(--brass)','var(--ok)'][i%3]}`;box.appendChild(p)}
-  document.body.appendChild(box);setTimeout(()=>box.remove(),4500);
-}
-let lastV=null;
-function render(){
-  const v=!S?'home':S.view==='result'?'result':'quiz',app=$('#app');
-  app.innerHTML=!S?home():v==='result'?result():quiz();
-  if(v!==lastV){
-    lastV=v;app.classList.remove('fx');void app.offsetWidth;app.classList.add('fx');
-    clearTimeout(window._fx);window._fx=setTimeout(()=>app.classList.remove('fx'),1300);
-    document.querySelectorAll('.cu').forEach(countUp);
-    if(v==='result')confetti();
-  }
-  observe();
-}
-function finish(){
-  S.done=true;
-  S.items.forEach(i=>{if(full(i)){wrong.delete(i.id);okset.add(i.id)}else{wrong.add(i.id);okset.delete(i.id)}});
-  saveWrong();S.view='result';render();window.scrollTo(0,0);
-}
-document.addEventListener('click',e=>{
-  const b=e.target.closest('[data-a]');if(!b||b.tagName==='DETAILS')return;
-  const a=b.dataset.a,d=b.dataset;
-  if(a==='mode'){cfg.mode=d.v;render();return}
-  if(a==='shuf'){cfg.shuffle=d.v==='1';render();return}
-  if(a==='part'){start(ITEMS.filter(i=>+d.p===0||i.part===+d.p));return}
-  if(a==='wrong'){start(ITEMS.filter(i=>wrong.has(i.id)&&(+d.p===0||i.part===+d.p)));return}
-  if(a==='clearwrong'){if(b.dataset.arm){wrong.clear();saveWrong();render()}else{b.dataset.arm=1;b.textContent='Bấm lại để xoá hết'}return}
-  if(a==='home'){S=null;render();window.scrollTo(0,0);return}
-  if(a==='theme'){const c=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),n=c==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('ls12_th',n)}catch(e){}return}
-  if(!S)return;
-  const it=d.id&&S.items.find(x=>x.id===d.id);
-  if(a==='pick'){choose(it,d.k);return}
-  if(a==='tf'){if(!reveal(it)){const t=tfAns(it);if(!(cfg.mode==='practice'&&t[d.l]!==undefined)){t[d.l]=d.v==='true';S.last={id:it.id,k:d.l};track(it);upd(it,t[d.l]===it.sts.find(s=>s.label===d.l).answer)}}return}
-  if(a==='go'){if(S.view==='result'){S.view=null;render();setTimeout(()=>jump(+d.i),30)}else jump(+d.i);return}
-  if(a==='finish'){
-    if(S.done){S.view='result';render();window.scrollTo(0,0);return}
-    const un=S.items.filter(i=>!answered(i)).length;if(!un||confirmFinish(un))finish();return}
-  if(a==='review'){S.view=null;render();window.scrollTo(0,0);return}
-  if(a==='redo'){const un=S.items.filter(i=>!answered(i)).length;if(!S.done&&un&&!b.dataset.arm){b.dataset.arm=1;b.textContent='Còn '+un+' câu chưa làm, bấm lại để chuyển';return}const l=S.items.filter(i=>S.done?!full(i):answered(i)&&!full(i));if(l.length)start(l);return}
-  if(a==='redowrong'){const l=S.items.filter(i=>i.part===+d.p&&!full(i));if(l.length)start(l);return}
-  if(a==='redopart'){start(ITEMS.filter(i=>i.part===+d.p));return}
-  if(a==='restart'){if(S.done||!Object.keys(S.ans).length||b.dataset.arm)start(S.items);else{b.dataset.arm=1;b.textContent='Bấm lại để làm lại từ đầu'}return}
-});
-document.addEventListener('toggle',e=>{if(S&&e.target.closest&&e.target.closest('#hdr'))S.nav=e.target.open},true);
-// alert/confirm are blocked in published pages, so two-step button instead
-let armed=false;
-function confirmFinish(un){
-  if(!armed){armed=true;document.querySelectorAll('[data-a="finish"]').forEach(b=>b.textContent='Còn '+un+' câu chưa làm, bấm lại để nộp');setTimeout(()=>{armed=false;if(S&&!S.done)document.querySelectorAll('[data-a="finish"]').forEach(b=>b.textContent='Nộp bài')},4000);return false}
-  armed=false;return true;
-}
-
-const MQ=['Tuyên bố Băng Cốc 1967','Cách mạng tháng Tám 1945','Hiệp định Giơ-ne-vơ 1954','Hiệp định Pa-ri 1973','Đại thắng mùa Xuân 1975','Đổi mới 1986','Hiến chương ASEAN 2007','Cộng đồng ASEAN 2015'].map(s=>`<span>${s}</span>`).join('');
-function choose(it,k){if(reveal(it))return;S.ans[it.id]=k;S.last={id:it.id,k};track(it);upd(it,k===it.ans)}
-function toast(m){let e=document.getElementById('toast');if(!e){e=document.createElement('div');e.id='toast';document.body.appendChild(e)}e.textContent=m;e.classList.remove('show');void e.offsetWidth;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2300)}
-function burst(x,y){if(RM)return;const C=['var(--gold)','var(--ok)','var(--seal)'];for(let i=0;i<18;i++){const p=document.createElement('i'),g=i/18*6.283+Math.random(),r=36+Math.random()*58;p.className='sp';p.style.cssText=`--x:${x}px;--y:${y}px;--dx:${Math.cos(g)*r}px;--dy:${Math.sin(g)*r}px;--c:${C[i%3]}`;document.body.appendChild(p);setTimeout(()=>p.remove(),850)}}
-function burstAt(it){const q=document.getElementById('q-'+it.id);if(!q)return;const el=it.kind==='mcq'?q.querySelector('.ch.ok .k'):[...q.querySelectorAll('.st')].map(s=>s.querySelector('.tf .ok.fresh')).find(Boolean);if(!el)return;const r=el.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2)}
-const ao='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.qs.active').forEach(x=>x.classList.remove('active'));e.target.classList.add('active')}}),{rootMargin:'-42% 0px -42% 0px'}):null;
-document.addEventListener('mousemove',e=>{const h=e.target.closest&&e.target.closest('.hero,.part');if(!h)return;const r=h.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;h.style.setProperty('--mx',x+'px');h.style.setProperty('--my',y+'px');if(h.classList.contains('hero')){h.style.setProperty('--px',(x/r.width-.5)*2);h.style.setProperty('--py',(y/r.height-.5)*2)}},{passive:true});
-document.addEventListener('keydown',e=>{
-  if(!S||S.view==='result'||e.ctrlKey||e.metaKey||e.altKey||/INPUT|TEXTAREA/.test(e.target.tagName))return;
-  const act=document.querySelector('.qs.active')||document.querySelector('.qs');if(!act)return;
-  const i=S.items.findIndex(x=>'q-'+x.id===act.id),k=e.key.toLowerCase();
-  if(k.length===1&&'abcd'.includes(k)){const it=S.items[i];if(it&&it.kind==='mcq'){e.preventDefault();choose(it,k.toUpperCase())}}
-  else if(k==='arrowdown'||k==='j'){e.preventDefault();jump(Math.min(S.items.length-1,i+1))}
-  else if(k==='arrowup'||k==='k'){e.preventDefault();jump(Math.max(0,i-1))}
-});
-try{const th=localStorage.getItem('ls12_th');if(th)document.documentElement.dataset.theme=th}catch(e){}
+:root{--bg:#fbfaff;--card:#fff;--ink:#26234d;--mut:#6f6b93;--line:#e4e1f4;--pri:#5b4cf0;--on:#fff;--pink:#e5487f;--ok:#0b8a5f;--okb:#ddf8ea;--no:#d03446;--nob:#ffe6e9;--c:var(--pri);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#141327;--card:#1f1d3a;--ink:#efedff;--mut:#aaa6d0;--line:#38355f;--pri:#978cff;--on:#141327;--pink:#ff7aa9;--ok:#55dca8;--okb:#123d30;--no:#ff8d98;--nob:#47202c}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141327;--card:#1f1d3a;--ink:#efedff;--mut:#aaa6d0;--line:#38355f;--pri:#978cff;--on:#141327;--pink:#ff7aa9;--ok:#55dca8;--okb:#123d30;--no:#ff8d98;--nob:#47202c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(700px 420px at 0 0,#8b7bff26,transparent),radial-gradient(600px 400px at 100% 10%,#2fd6b524,transparent),var(--bg);color:var(--ink);font:16px/1.65 'Be Vietnam Pro',system-ui,sans-serif;min-height:100vh}
+main{max-width:1040px;margin:auto;padding:16px 16px 110px}h1,h2,h3,.num{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.2;margin:0}p{margin:6px 0}.mut{color:var(--mut);font-size:.9rem}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:2px solid var(--line);border-bottom-width:5px;background:var(--card);border-radius:16px;padding:9px 18px;min-height:50px;font-weight:600;transition:transform .1s,border-color .15s,filter .15s}
+button:hover:enabled{border-color:var(--c);filter:brightness(1.05)}button:active:enabled{transform:translateY(3px);border-bottom-width:2px}button:disabled{cursor:default}button:disabled:not([data-v]){opacity:.45}:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.pri{background:var(--c);border-color:var(--c);border-bottom-color:color-mix(in srgb,var(--c),#000 30%);color:var(--on)}.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.hero{text-align:center;padding:30px 0 6px}.hero h1{font-size:clamp(2.4rem,10vw,4.4rem);font-weight:800}
+.els{display:flex;justify-content:center;gap:10px;margin-bottom:12px}.el{width:clamp(58px,16vw,78px);aspect-ratio:1;border-radius:18px;background:var(--e);color:#fff;display:grid;place-content:center;box-shadow:0 6px 0 color-mix(in srgb,var(--e),#000 30%);animation:bob 3s ease-in-out infinite alternate;position:relative}.el b{font:800 2rem 'Baloo 2',sans-serif}.el small{position:absolute;top:4px;left:9px;font-size:.7rem}@keyframes bob{to{transform:translateY(-8px) rotate(4deg)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:24px 0}
+.box{background:var(--card);border:2px solid var(--line);border-radius:26px;padding:22px;box-shadow:0 12px 30px #4a3ab814}
+.exam{padding:0;overflow:hidden;--c:#0e9f8a}.exam.t1{--c:#e5487f}.band{background:var(--c);color:#fff;padding:18px 22px;display:flex;justify-content:space-between;align-items:center}.band .num{font-size:3.6rem}.band span:last-child{font-size:3rem}.in{padding:6px 22px 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chips span{background:color-mix(in srgb,var(--c) 13%,transparent);border-radius:30px;padding:3px 12px;font-size:.85rem;font-weight:600}
+.layout{display:grid;gap:22px;align-items:start}@media(min-width:900px){.layout{grid-template-columns:minmax(0,1fr) 250px}}
+.bar{position:sticky;top:calc(8px + env(safe-area-inset-top,0px));z-index:5;display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;background:var(--card);border:2px solid var(--line);border-radius:24px;box-shadow:0 8px 22px #0000001f}.bar button{min-height:42px;padding:4px 14px}
+.tube{flex:1;height:16px;border-radius:20px;background:var(--line);overflow:hidden}.tube i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#5b4cf0,#e5487f,#ffb020);box-shadow:inset 0 4px #ffffff55;transition:width .5s}
+.p2{--c:#9446d6}.p3{--c:#d96a06}h3{margin:28px 0 0;font-size:1.25rem;color:#fff;background:var(--c);padding:10px 20px;border-radius:18px}
+.q{margin-top:16px;scroll-margin-top:90px}.q.done-ok{border-color:var(--ok)}.q.done-no{border-color:var(--no)}
+.tag{display:inline-block;background:var(--c);color:#fff;border-radius:30px;padding:2px 14px;font-weight:600;font-size:.85rem;margin-right:8px}.q>p{font-size:1.05rem;margin-top:12px}
+.opts{display:grid;gap:12px;margin-top:14px}@media(min-width:620px){.opts{grid-template-columns:1fr 1fr}}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;font-weight:400;padding:10px 14px}.opt b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--c);border:2px solid var(--c)}.opt.ok b{background:var(--ok);border-color:var(--ok);color:var(--card)}.opt.no b{background:var(--no);border-color:var(--no);color:var(--card)}
+.ok,.ok:disabled{background:var(--okb);border-color:var(--ok)}.no,.no:disabled{background:var(--nob);border-color:var(--no)}
+.pop{animation:pop .45s}.shake{animation:shake .45s}@keyframes pop{45%{transform:scale(1.06)}}@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.why{margin-top:14px;padding:12px 16px;border-radius:16px;background:color-mix(in srgb,var(--c) 9%,transparent);animation:in .35s}@keyframes in{from{opacity:0;transform:translateY(-8px)}}
+.st{background:var(--bg);border-radius:18px;margin-top:12px;padding:12px 14px}.st .row{margin-top:8px}.st button{flex:1;max-width:170px}
+input{flex:1;min-width:0;padding:10px 16px;border-radius:16px;border:2px solid var(--line);background:var(--bg)}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:7px}.map button{min-height:40px;padding:0;font-size:.85rem;border-radius:12px;border-bottom-width:3px}
+aside{position:sticky;top:90px;max-height:calc(100vh - 110px);overflow:auto}.fab,.fab2{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:8;box-shadow:0 8px 20px #0003}.fab{right:16px;display:none}.fab2{left:16px}.fab2[hidden]{display:none}.redo{border-color:var(--pink);color:var(--pink)}
+@media(max-width:899px){aside{display:none;position:fixed;left:12px;right:12px;top:auto;bottom:calc(84px + env(safe-area-inset-bottom,0px));max-height:55vh;z-index:8}aside.open{display:block}.fab{display:block}.box.q{padding:18px 14px}}
+.ring{width:170px;aspect-ratio:1;margin:14px auto;border-radius:50%;display:grid;place-items:center;background:radial-gradient(var(--card) 60%,transparent 61%),conic-gradient(var(--pri) var(--p),var(--line) 0)}.ring .num{font-size:2.8rem}#sum{text-align:center}#sum .row{justify-content:center}
+sub,sup{font-size:.72em;line-height:0}sub{vertical-align:-.25em}sup{vertical-align:.5em}
+.bub{position:fixed;pointer-events:none;border-radius:50%;border:2px solid;background:#fff5;animation:up 1s ease-out forwards;z-index:9}@keyframes up{to{transform:translate(var(--x),-180px) scale(1.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body><main id="app"></main><script>
+const D=[{"code":"002","items":[{"t":1,"n":1,"q":"Ester nào sau đây tác dụng với dung dịch NaOH thu được sodium acetate?","o":["CH3COOC2H5","C2H5COOCH3","HCOOCH3","HCOOC2H5"],"a":"A","e":"Thủy phân kiềm của ethyl acetate tạo CH3COONa và C2H5OH.","old":false},{"t":1,"n":2,"q":"Thêm methylamine đến dư vào dung dịch FeCl3 thì thu được","o":["kết tủa màu nâu đỏ","dung dịch màu vàng nâu","kết tủa màu vàng nâu","dung dịch màu nâu đỏ"],"a":"A","e":"Methylamine có tính base, tạo kết tủa Fe(OH)3 màu nâu đỏ.","old":false},{"t":1,"n":3,"q":"Peptide bị thủy phân hoàn toàn nhờ xúc tác thích hợp tạo thành các","o":["alcohol","α-amino acid","amine","aldehyde"],"a":"B","e":"Thủy phân hoàn toàn peptide thu được các α-amino acid.","old":false},{"t":1,"n":4,"q":"Ester X có công thức phân tử C4H8O2. Thủy phân X trong dung dịch H2SO4 loãng, đun nóng, thu được sản phẩm gồm acetic acid và chất hữu cơ Y. Công thức của Y là","o":["HCOOH","CH3OH","CH3COOH","C2H5OH"],"a":"D","e":"X là ethyl acetate; thủy phân tạo CH3COOH và C2H5OH.","old":false},{"t":1,"n":5,"q":"Số nguyên tử hydrogen có trong một phân tử aniline là","o":["5","9","7","11"],"a":"C","e":"Aniline có công thức C6H5NH2, tổng cộng 7 nguyên tử H.","old":false},{"t":1,"n":6,"q":"Cho 4,5 gam ethylamine tác dụng vừa đủ với dung dịch HCl. Khối lượng muối thu được là","o":["7,65 gam","8,15 gam","8,10 gam","4,50 gam"],"a":"B","e":"n ethylamine = 4,5/45 = 0,1 mol; muối C2H5NH3Cl có M = 81,5, nên m = 8,15 g.","old":false},{"t":1,"n":7,"q":"“Polymer là những hợp chất có phân tử khối ...(1)... do nhiều đơn vị nhỏ (gọi là ...(2)...) liên kết với nhau tạo nên”. Nội dung phù hợp trong chỗ trống (1) và (2) lần lượt là","o":["lớn và mắt xích","trung bình và monomer","trung bình và mắt xích","lớn và monomer"],"a":"A","e":"Polymer có phân tử khối lớn, gồm nhiều mắt xích liên kết với nhau.","old":false},{"t":1,"n":8,"q":"Polymer nào dưới đây có chứa nguyên tố chlorine?","o":["PE","PP","PVC","PS"],"a":"C","e":"PVC là poly(vinyl chloride), có nguyên tố chlorine.","old":false},{"t":1,"n":9,"q":"Polyethylene là sản phẩm của phản ứng trùng hợp chất nào dưới đây?","o":["CH2=CH–Cl","CH2=CH2","CH2=CH–C6H5","CH2=CH–CH3"],"a":"B","e":"Ethylene CH2=CH2 trùng hợp tạo polyethylene.","old":false},{"t":1,"n":10,"q":"Polymer Y có kí hiệu nhựa số 2 – HDPE (High Density Polyethylene). Đây là loại nhựa nhiệt dẻo mật độ cao, được dùng nhiều để chế tạo bình đựng sữa, dầu ăn, túi nhựa, bình đựng chất tẩy rửa, đồ chơi,... Vật liệu làm từ Y thường có thể tái chế được và được đánh giá có độ an toàn cao hơn so với nhiều loại nhựa khác. Polymer Y là","o":["poly(methyl methacrylate)","nylon-6,6","polyethylene","polyisoprene"],"a":"C","e":"HDPE là polyethylene mật độ cao.","old":false},{"t":1,"n":11,"q":"Một học sinh đun nóng riêng hai mẫu vật liệu: mẫu (1) là mảnh túi nilon, mẫu (2) là mảnh vỏ ổ cắm điện. Kết quả: mẫu (1) mềm ra, nóng chảy thành chất lỏng nhớt, để nguội lại đông cứng; mẫu (2) không nóng chảy mà bị hóa đen khi đun ở nhiệt độ cao. Kết luận nào sau đây đúng?","o":["Cả hai mẫu đều là polymer nhiệt dẻo","Mẫu (1) là polymer nhiệt rắn, mẫu (2) là polymer nhiệt dẻo","Mẫu (1) là polymer nhiệt dẻo, có thể tái chế bằng cách nung chảy rồi tạo hình lại","Mẫu (2) có thể tái chế bằng cách nung chảy rồi tạo hình lại"],"a":"C","e":"Mẫu (1) có tính nhiệt dẻo; mẫu (2) có tính nhiệt rắn.","old":false},{"t":1,"n":12,"q":"Một loại polyethylene dùng làm màng bọc thực phẩm có phân tử khối trung bình là 420000. Hệ số polymer hóa trung bình của loại polyethylene này là","o":["12000","7500","10000","15000"],"a":"D","e":"Mắt xích polyethylene C2H4 có M = 28; n = 420000/28 = 15000.","old":false},{"t":1,"n":13,"q":"Cặp oxi hóa – khử nào sau đây có giá trị thế điện cực chuẩn lớn hơn 0?","o":["K+/K","Ba2+/Ba","Cu2+/Cu","Li+/Li"],"a":"C","e":"E°(Cu2+/Cu) = +0,340 V; các cặp kim loại kiềm/kiềm thổ nêu ra có E° âm.","old":false},{"t":1,"n":14,"q":"Trong pin Galvani, dụng cụ dùng để đo sức điện động của pin là","o":["ampe kế","cầu muối","ắc quy","vôn kế"],"a":"D","e":"Sức điện động được đo bằng vôn kế.","old":false},{"t":1,"n":15,"q":"Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử: Al3+/Al: −1,676 V; Fe2+/Fe: −0,440 V; Cu2+/Cu: +0,340 V; Ag+/Ag: +0,799 V. Dựa vào bảng trên, kim loại có tính khử mạnh nhất là","o":["Fe","Ag","Cu","Al"],"a":"D","e":"Kim loại có E° khử càng nhỏ thì tính khử càng mạnh; Al là nhỏ nhất.","old":false},{"t":1,"n":16,"q":"Cho thứ tự sắp xếp một số cặp oxi hóa – khử trong dãy điện hóa: Al3+/Al; Fe2+/Fe; Sn2+/Sn; Cu2+/Cu. Cặp kim loại – dung dịch muối nào sau đây có xảy ra phản ứng?","o":["Fe và CuSO4","Fe và Al2(SO4)3","Sn và FeSO4","Cu và SnSO4"],"a":"A","e":"Fe khử được Cu2+ thành Cu vì Fe có tính khử mạnh hơn Cu.","old":false},{"t":1,"n":17,"q":"Cho phản ứng hóa học: Cu + 2Ag+ → Cu2+ + 2Ag. Phát biểu nào sau đây về phản ứng trên là đúng?","o":["Ag+ khử Cu thành Cu2+","Cu2+ có tính oxi hóa mạnh hơn Ag+","Cu có tính khử yếu hơn Ag","Cu là chất khử, Ag+ là chất oxi hóa"],"a":"D","e":"Cu nhường electron nên là chất khử; Ag+ nhận electron nên là chất oxi hóa.","old":false},{"t":1,"n":18,"q":"Cho E°(Mg2+/Mg) = −2,356 V; E°(Zn2+/Zn) = −0,762 V; E°(Fe2+/Fe) = −0,440 V; E°(Cu2+/Cu) = +0,340 V. Pin Galvani có sức điện động chuẩn lớn nhất được tạo bởi hai kim loại nào sau đây?","o":["Zn và Cu","Mg và Cu","Fe và Cu","Mg và Zn"],"a":"B","e":"Hiệu điện thế lớn nhất là E°catot − E°anot = 0,340 − (−2,356) = 2,696 V, ứng với Mg–Cu.","old":false},{"t":2,"n":1,"q":"Trong phân tử amine, nguyên tử nitrogen còn cặp electron chưa liên kết giống ammonia nên amine có một số tính chất hóa học tương tự ammonia.","s":[["Tất cả amine đều làm quỳ tím ẩm chuyển sang màu xanh.",false,"Aniline là base rất yếu, không làm quỳ tím ẩm hóa xanh; vì vậy phát biểu 'tất cả' là sai."],["Các amine đều không độc, được sử dụng trong chế biến thực phẩm.",false,"Không phải mọi amine đều không độc hoặc dùng trong chế biến thực phẩm."],["Các amine đều có tính base mạnh hơn ammonia.",false,"Aniline có tính base yếu hơn ammonia."],["Aniline dễ tham gia phản ứng thế nguyên tử hydrogen trong nhân thơm.",true,"Nhóm –NH2 hoạt hóa vòng benzene, làm phản ứng thế trên nhân thơm dễ xảy ra."]],"old":false},{"t":2,"n":2,"q":"Tiến hành thí nghiệm: cho một ít mảnh hộp xốp polystyrene vào ống nghiệm khô, đun nóng. Dẫn hơi thoát ra vào ống nghiệm được làm lạnh, thu được chất lỏng X. Nhỏ vài giọt nước bromine vào X, lắc nhẹ thấy nước bromine mất màu.","s":[["Phản ứng nhiệt phân polystyrene thành styrene thuộc loại phản ứng cắt mạch polymer (depolymer hóa).",true,"Nhiệt phân polystyrene có thể tạo lại monomer styrene."],["Monomer styrene có công thức phân tử C8H10.",false,"Styrene có công thức C8H8."],["Chất lỏng X làm mất màu nước bromine vì phân tử styrene có liên kết đôi C=C ở nhánh vinyl (ngoài vòng benzene).",true,"Liên kết đôi ở nhánh vinyl tham gia phản ứng với bromine."],["Nhiệt phân 10,4 gam polystyrene với hiệu suất 80% thu được 0,1 mol styrene.",false,"Nếu mắt xích styrene có M = 104 thì 10,4 g tương ứng tối đa 0,1 mol; hiệu suất 80% chỉ thu 0,08 mol."]],"old":false},{"t":2,"n":3,"q":"Xét các phát biểu về pin điện hóa khi hoạt động.","s":[["Trong pin điện hóa, sự oxi hóa xảy ra ở cực âm.",true,"Trong pin Galvani, anode là cực âm và xảy ra oxi hóa."],["Quá trình khử xảy ra tại cực âm.",false,"Quá trình khử xảy ra tại cathode, là cực dương của pin Galvani."],["Trong pin điện hóa, cặp oxi hóa – khử có thế điện cực chuẩn lớn hơn đóng vai trò anode.",false,"Cặp có thế điện cực chuẩn lớn hơn thường là cathode."],["Dòng electron chuyển từ cực âm sang cực dương qua dây dẫn.",true,"Electron đi từ anode âm sang cathode dương qua dây dẫn."]],"old":false},{"t":2,"n":4,"q":"Một nhóm học sinh lắp pin Galvani gồm điện cực Zn nhúng trong dung dịch ZnSO4 1 M và điện cực Ag nhúng trong dung dịch AgNO3 1 M, nối hai dung dịch bằng cầu muối KNO3. Cho E°(Zn2+/Zn) = −0,762 V; E°(Ag+/Ag) = +0,799 V.","s":[["Điện cực Ag là cathode (cực dương) của pin.",true,"Ag+ bị khử tại cathode."],["Khi pin hoạt động, khối lượng điện cực Zn giảm dần.",true,"Zn bị oxi hóa thành Zn2+ nên điện cực Zn tan dần."],["Sức điện động chuẩn của pin là 0,037 V.",false,"E°pin = 0,799 − (−0,762) = 1,561 V."],["Khi có 0,65 gam Zn bị hòa tan thì khối lượng điện cực Ag tăng 2,16 gam.",true,"nZn = 0,65/65 = 0,01 mol; nAg = 0,02 mol; mAg = 2,16 g. Phát biểu là Đúng."]],"old":true},{"t":3,"n":1,"q":"Cho m gam dung dịch glucose 1% vào lượng dư dung dịch AgNO3 trong NH3, đun nóng nhẹ đến phản ứng hoàn toàn thu được 2,16 gam Ag. Giá trị của m là bao nhiêu?","a":"180 g","e":"nAg = 2,16/108 = 0,02 mol; 1 mol glucose tạo 2 mol Ag nên nglucose = 0,01 mol. mglucose = 1,8 g; dung dịch 1% nên mdd = 1,8/0,01 = 180 g.","old":false},{"t":3,"n":2,"q":"Xà phòng hóa hoàn toàn 44,5 kg tristearin bằng dung dịch NaOH vừa đủ, thu được sodium stearate dùng làm xà phòng. Biết loại xà phòng này chứa 85% sodium stearate về khối lượng. Khối lượng xà phòng thu được là bao nhiêu kg?","a":"54,0 kg","e":"M(tristearin) = 890 g/mol; M(sodium stearate) = 306 g/mol. 44,5/890 = 0,05 kmol tristearin tạo 0,15 kmol sodium stearate, tức 45,9 kg sodium stearate. Khối lượng xà phòng = 45,9/0,85 = 54,0 kg nếu 85% là hàm lượng thành phần trong xà phòng.","old":false},{"t":3,"n":3,"q":"Tơ nylon-6,6 được điều chế bằng phản ứng trùng ngưng hexamethylenediamine với adipic acid. Một đoạn mạch nylon-6,6 có phân tử khối là 33900. Số mắt xích trong đoạn mạch đó là bao nhiêu?","a":"150","e":"Mắt xích nylon-6,6 có khối lượng mol 226 g/mol; n = 33900/226 = 150.","old":false},{"t":3,"n":4,"q":"Trong công nghiệp, polyethylene được sản xuất bằng cách trùng hợp ethylene. Từ 2,8 tấn ethylene, với hiệu suất 85%, thu được bao nhiêu tấn polyethylene? (kết quả được làm tròn đến hàng phần mười)","a":"2,4 tấn","e":"Khối lượng polymer theo lý thuyết bằng khối lượng ethylene đã tham gia; 2,8 × 0,85 = 2,38 tấn, làm tròn đến hàng phần mười là 2,4 tấn.","old":false},{"t":3,"n":5,"q":"Cho các cặp oxi hóa – khử của kim loại và thế điện cực chuẩn tương ứng: Na+/Na: −2,713 V; Ca2+/Ca: −2,84 V; Ni2+/Ni: −0,257 V; Au3+/Au: +1,52 V. Trong các kim loại trên, có bao nhiêu kim loại tác dụng được với dung dịch HCl ở điều kiện chuẩn, giải phóng khí H2?","a":"3","e":"Các kim loại có E°(M^n+/M) < 0 có thể khử H+ thành H2: Na, Ca, Ni. Au không phản ứng; tổng cộng 3 kim loại.","old":false},{"t":3,"n":6,"q":"Cho thế điện cực chuẩn: E°(Ni2+/Ni) = −0,257 V; E°(Ag+/Ag) = +0,799 V. Sức điện động chuẩn của pin Galvani Ni – Ag là bao nhiêu vôn? (kết quả được làm tròn đến hàng phần mười)","a":"1,1 V","e":"E°pin = 0,799 − (−0,257) = 1,056 V; làm tròn đến hàng phần mười là 1,1 V.","old":false}]},{"code":"003","items":[{"t":1,"n":1,"q":"Chất nào sau đây là acid béo?","o":["Cellulose","Stearic acid","Glycerol","Tristearin"],"a":"B","e":"Stearic acid là một acid béo.","old":false},{"t":1,"n":2,"q":"Các amine được điều chế bằng cách","o":["oxi hóa ammonia","alkyl hóa ammonia","halogen hóa alkane","hydrogen hóa alkene"],"a":"B","e":"Alkyl hóa ammonia bằng dẫn xuất halogen có thể tạo amine.","old":false},{"t":1,"n":3,"q":"Peptide là các hợp chất hữu cơ được tạo thành từ các","o":["đơn vị glucose","acid béo","đơn vị α-amino acid","đơn vị hydrocarbon"],"a":"C","e":"Peptide hình thành từ các α-amino acid nối với nhau bằng liên kết peptide.","old":false},{"t":1,"n":4,"q":"Phát biểu nào sau đây KHÔNG đúng?","o":["Chất béo là triester của ethylene glycol với các acid béo","Các chất béo thường không tan trong nước và nhẹ hơn nước","Triolein có khả năng tham gia phản ứng cộng hydrogen khi đun nóng có xúc tác Ni","Chất béo bị thủy phân khi đun nóng trong dung dịch base"],"a":"A","e":"Chất béo là triester của glycerol, không phải ethylene glycol.","old":false},{"t":1,"n":5,"q":"Amine là các dẫn xuất của ammonia, trong đó 1, 2 hay 3 nguyên tử H của NH3 được thay thế bằng gốc alkyl hoặc aryl. Phát biểu về amine nào dưới đây là đúng?","o":["Nhỏ aniline vào dung dịch bromine xuất hiện kết tủa vàng","Isopropylamine là amine bậc một","Dung dịch aniline làm quỳ tím hóa xanh","Ethylamine là chất lỏng ở điều kiện thường"],"a":"B","e":"Isopropylamine có cấu tạo (CH3)2CHNH2 nên là amine bậc một.","old":false},{"t":1,"n":6,"q":"Cho 8,9 gam alanine tác dụng vừa đủ với dung dịch NaOH. Khối lượng muối thu được là","o":["12,5 gam","9,9 gam","11,1 gam","13,3 gam"],"a":"C","e":"M(alanine) = 89; n = 0,1 mol. Muối sodium alaninate có M = 111 nên m = 11,1 g.","old":false},{"t":1,"n":7,"q":"Polymer nào sau đây có chứa nguyên tố nitrogen?","o":["Polystyrene","Poly(vinyl chloride)","Polyisoprene","Nylon-6,6"],"a":"D","e":"Nylon-6,6 chứa nhóm amide có nguyên tố nitrogen.","old":false},{"t":1,"n":8,"q":"Quá trình cộng hợp liên tiếp nhiều phân tử nhỏ giống nhau hoặc tương tự nhau (monomer) tạo thành phân tử lớn (polymer) được gọi là phản ứng","o":["thủy phân","trùng hợp","trùng ngưng","xà phòng hóa"],"a":"B","e":"Đó là phản ứng trùng hợp.","old":false},{"t":1,"n":9,"q":"Nhựa LDPE (kí hiệu nhựa số 4, Low Density Polyethylene) dùng làm bao bì sản phẩm đông lạnh, bao bì mì gói, vỏ bánh,... Đây là loại nhựa nhiệt dẻo, không nên sử dụng ở nhiệt độ quá cao (không nên dùng trong lò vi sóng) vì có thể sinh ra các chất độc hại cho cơ thể. Kí hiệu LDPE có ý nghĩa là","o":["loại nhựa dẻo mật độ thấp","loại nhựa dẻo mật độ cao","loại nhựa an toàn ở nhiệt độ cao","loại nhựa có độ đàn hồi cao"],"a":"A","e":"LDPE là viết tắt của Low Density Polyethylene.","old":false},{"t":1,"n":10,"q":"Nhựa Z là vật liệu có giá thành thấp, khá cứng, không mềm dẻo như PE, dễ bị xé rách khi có một vết cắt hoặc vết thủng nhỏ, chịu được nhiệt độ cao tới 100 °C. Z thuộc loại polymer nhiệt dẻo có kí hiệu là PP. Z là","o":["poly(methyl methacrylate)","polystyrene","cellulose","polypropylene"],"a":"D","e":"PP là polypropylene.","old":false},{"t":1,"n":11,"q":"Khi phân tích thành phần một polymer X thấy tỉ lệ số mol C và H tương ứng là 1 : 1. X là polymer nào dưới đây?","o":["Polypropylene","Tinh bột","Polystyrene","Poly(vinyl chloride)"],"a":"C","e":"Mắt xích polystyrene có công thức C8H8 nên tỉ lệ C:H = 1:1.","old":false},{"t":1,"n":12,"q":"Trong công nghiệp, PVC được sản xuất bằng cách trùng hợp vinyl chloride. Từ 2,5 tấn vinyl chloride, với hiệu suất 80%, khối lượng PVC thu được là","o":["2,0 tấn","2,5 tấn","3,125 tấn","1,6 tấn"],"a":"A","e":"Khối lượng polymer theo lý thuyết bằng khối lượng monomer; 2,5 × 0,80 = 2,0 tấn.","old":false},{"t":1,"n":13,"q":"Cặp oxi hóa – khử nào sau đây có giá trị thế điện cực chuẩn nhỏ hơn 0?","o":["Ag+/Ag","Na+/Na","Hg2+/Hg","Cu2+/Cu"],"a":"B","e":"E°(Na+/Na) = −2,713 V < 0.","old":false},{"t":1,"n":14,"q":"Ở điều kiện chuẩn, kim loại nào sau đây khử được ion H+ thành H2?","o":["Mg","Cu","Hg","Au"],"a":"A","e":"Mg có thế điện cực chuẩn âm nên khử được H+ thành H2.","old":false},{"t":1,"n":15,"q":"Trong cầu muối của pin điện hóa Zn – Cu có sự di chuyển của","o":["các ion","các electron","các nguyên tử Zn","các nguyên tử Cu"],"a":"A","e":"Cầu muối cho các ion dịch chuyển để duy trì trung hòa điện.","old":false},{"t":1,"n":16,"q":"Cho thế điện cực chuẩn của các cặp oxi hóa – khử Fe2+/Fe; Na+/Na; Ag+/Ag; Mg2+/Mg; Cu2+/Cu lần lượt là −0,44 V; −2,713 V; +0,799 V; −2,356 V; +0,340 V. Ở điều kiện chuẩn, kim loại Cu khử được ion kim loại nào sau đây?","o":["Na+","Mg2+","Ag+","Fe2+"],"a":"C","e":"Cu khử được ion có E° lớn hơn E°(Cu2+/Cu); Ag+ có E° = +0,799 V.","old":false},{"t":1,"n":17,"q":"Thế điện cực chuẩn của các cặp oxi hóa – khử của kim loại M+/M và R2+/R lần lượt là +0,799 V và +0,34 V. Nhận xét nào sau đây là đúng ở điều kiện chuẩn?","o":["M có tính khử mạnh hơn R","M+ có tính oxi hóa yếu hơn R2+","M khử được ion H+ thành H2","R khử được ion M+ thành M"],"a":"D","e":"R có E° nhỏ hơn nên có tính khử mạnh hơn M; R khử được M+.","old":false},{"t":1,"n":18,"q":"Cho E°(Fe2+/Fe) = −0,440 V; E°(Cu2+/Cu) = +0,340 V. Một người pha thuốc trừ nấm cho cây trồng chứa CuSO4 trong thùng bằng sắt (không sơn, không mạ). Sau một thời gian, thùng bị thủng và thuốc kém tác dụng. Nguyên nhân chính là","o":["Cu khử ion Fe2+ thành Fe, thùng bị ăn mòn","CuSO4 bị phân hủy thành CuO và SO3","ion SO4^2− oxi hóa Fe thành Fe3+","Fe khử ion Cu2+ thành Cu, sắt bị hòa tan dần"],"a":"D","e":"Fe bị oxi hóa thành Fe2+ và Cu2+ bị khử thành Cu, làm thùng sắt bị ăn mòn.","old":false},{"t":2,"n":1,"q":"Glucose và fructose có nhiều trong mật ong (40% fructose + 30% glucose) và nhiều loại trái cây (táo, lựu, nho, lê,...), trong một số loại rau củ (cà rốt, củ cải đường,...).","s":[["Fructose là monosaccharide duy nhất có trong mật ong.",false,"Mật ong có cả fructose và glucose, cùng các thành phần khác."],["Glucose và fructose đều là chất rắn dễ tan trong nước có vị ngọt.",true,"Cả hai đều là monosaccharide có vị ngọt và tan tốt trong nước."],["Trái cây chín chứa nhiều fructose, mật ong chứa nhiều glucose mà glucose có vị ngọt hơn fructose nên mật ong ngọt hơn nhiều loại trái cây chín.",false,"Fructose có độ ngọt cao hơn glucose; lập luận trong phát biểu là sai."],["Glucose và fructose đều có công thức phân tử C6H12O6.",true,"Hai chất có cùng công thức phân tử C6H12O6."]],"old":false},{"t":2,"n":2,"q":"Khi đun nóng cao su thiên nhiên (polyisoprene) với lưu huỳnh thu được cao su lưu hóa, trong đó các mạch polymer được nối với nhau chủ yếu bằng các cầu nối disulfide –S–S–. Giả thiết mỗi cầu nối –S–S– được tạo thành bằng cách thay thế hai nguyên tử H ở hai nhóm –CH2– trên các mạch.","s":[["Lưu hóa cao su là phản ứng tăng mạch polymer, tạo ra cấu trúc mạng không gian.",true,"Các cầu sulfur liên kết các mạch polymer với nhau thành mạng không gian."],["Ngâm hai mẫu cao su chưa lưu hóa và đã lưu hóa có cùng khối lượng vào xăng, mẫu cao su đã lưu hóa sẽ tan nhanh hơn.",false,"Cao su lưu hóa có mạng liên kết ngang nên khó tan hơn, thường chỉ trương nở."],["Lốp xe được làm từ cao su lưu hóa vì cao su lưu hóa đàn hồi tốt, bền nhiệt và bền cơ học hơn cao su chưa lưu hóa.",true,"Đây là các tính chất cải thiện nhờ lưu hóa."],["Kết quả phân tích một mẫu cao su lưu hóa cho thấy mẫu chứa 2% lưu huỳnh về khối lượng; như vậy trung bình cứ khoảng 23 mắt xích isoprene có một cầu nối –S–S–.",false,"Một cầu –S–S– cần 2 nguyên tử S; theo giả thiết, lượng S này tương ứng xấp xỉ 46 mắt xích isoprene mỗi cầu, không phải 23."]],"old":false},{"t":2,"n":3,"q":"Xét các nhận định về thế điện cực chuẩn và tính oxi hóa – khử của các cặp oxi hóa – khử kim loại.","s":[["Kim loại có thế điện cực chuẩn nhỏ hơn có tính khử mạnh hơn.",true,"E° khử càng nhỏ thì kim loại ở dạng khử càng dễ nhường electron."],["Trong nước, thế điện cực chuẩn của cặp M+/M càng lớn thì dạng oxi hóa có tính oxi hóa càng yếu.",false,"E° càng lớn thì dạng oxi hóa có tính oxi hóa càng mạnh."],["Trong số các ion Ag+, Al3+, Fe2+, Cu2+, ion có tính oxi hóa mạnh nhất ở điều kiện chuẩn là Cu2+.",false,"Ag+ có E°(Ag+/Ag) lớn hơn Cu2+, nên Ag+ có tính oxi hóa mạnh hơn."],["Trong dãy điện hóa của kim loại, khi đi từ trái sang phải, tính oxi hóa của các ion kim loại tăng dần.",true,"Theo chiều tăng E° khử, tính oxi hóa của dạng ion tăng."]],"old":false},{"t":2,"n":4,"q":"Một học sinh nhúng ba lá kim loại Zn, Cu, Ag (đã làm sạch bề mặt) vào ba ống nghiệm riêng biệt, mỗi ống chứa dung dịch Cu(NO3)2 1 M. Cho E°(Zn2+/Zn) = −0,762 V; E°(Cu2+/Cu) = +0,340 V; E°(Ag+/Ag) = +0,799 V.","s":[["Trong ống nghiệm nhúng lá Zn, có lớp kim loại màu đỏ bám trên lá Zn.",true,"Zn khử Cu2+ thành Cu màu đỏ bám trên lá Zn."],["Lá Ag không phản ứng vì E°(Ag+/Ag) lớn hơn E°(Cu2+/Cu).",true,"Ag không đủ tính khử để khử Cu2+ thành Cu."],["Sau một thời gian, lấy lá Zn ra, làm khô, thấy khối lượng lá giảm 0,1 gam; số mol Zn đã phản ứng là 0,1 mol.",false,"0,1 g Zn tương ứng n = 0,1/65 ≈ 0,00154 mol, không phải 0,1 mol."],["Từ kết quả thí nghiệm, có thể sắp xếp tính khử của ba kim loại theo thứ tự Ag > Cu > Zn.",false,"Thứ tự tính khử đúng là Zn > Cu > Ag."]],"old":true},{"t":3,"n":1,"q":"Số đồng phân amine có thể có ứng với công thức phân tử C4H11N bằng bao nhiêu?","a":"8","e":"Có 4 amine bậc một, 3 amine bậc hai và 1 amine bậc ba; tổng cộng 8 đồng phân cấu tạo.","old":false},{"t":3,"n":2,"q":"Cho 9,0 gam glycine tác dụng vừa đủ với dung dịch HCl. Khối lượng muối thu được là bao nhiêu gam? (kết quả được làm tròn đến hàng phần mười)","a":"13,4 g","e":"M(glycine) = 75; n = 9/75 = 0,12 mol. Muối glycine hydrochloride có M = 111,5; m = 0,12 × 111,5 = 13,38 g ≈ 13,4 g.","old":false},{"t":3,"n":3,"q":"Polystyrene dùng làm hộp xốp có phân tử khối trung bình là 520000. Hệ số polymer hóa trung bình của loại polystyrene này là bao nhiêu?","a":"5000","e":"Mắt xích styrene C8H8 có M = 104; n = 520000/104 = 5000.","old":false},{"t":3,"n":4,"q":"Tơ capron có thể được điều chế bằng phản ứng trùng ngưng 6-aminohexanoic acid H2N(CH2)5COOH. Trùng ngưng 13,1 kg 6-aminohexanoic acid với hiệu suất 80%, khối lượng polymer thu được là bao nhiêu kg? (kết quả được làm tròn đến hàng phần mười)","a":"9,0 kg","e":"M monomer = 131; mắt xích sau tách H2O có M = 113. n monomer = 13,1/131 = 0,1 kmol; m polymer lý thuyết = 11,3 kg; với hiệu suất 80%: 11,3 × 0,8 = 9,04 kg ≈ 9,0 kg.","old":false},{"t":3,"n":5,"q":"Cho các cặp oxi hóa – khử và thế điện cực chuẩn tương ứng: Al3+/Al: −1,676 V; Ag+/Ag: +0,799 V; Mg2+/Mg: −2,356 V; Fe2+/Fe: −0,44 V. Có bao nhiêu kim loại (trong các kim loại trên) khử được ion Ag+ thành Ag ở điều kiện chuẩn?","a":"3","e":"Al, Mg và Fe có E° thấp hơn E°(Ag+/Ag), nên đều khử được Ag+; có 3 kim loại.","old":false},{"t":3,"n":6,"q":"Một pin chanh (lá kẽm và lá đồng cắm vào quả chanh) tạo ra điện áp khoảng 0,9 V. Để thắp sáng một đèn LED cần điện áp tối thiểu 3,0 V thì phải ghép nối tiếp ít nhất bao nhiêu pin chanh như vậy?","a":"4","e":"Cần n sao cho 0,9n ≥ 3,0; n ≥ 3,33 nên phải dùng ít nhất 4 pin nối tiếp.","old":false}]}],Q={};
+D.forEach(e=>e.items.forEach((q,i)=>{q.code=e.code;q.key=e.code+'-'+i;Q[q.key]=q}));
+let S={wrong:Object.values(Q).filter(q=>q.old).map(q=>q.key),run:null},view='home',fresh=null;
+try{S=JSON.parse(localStorage.getItem('hoa12'))||S}catch(e){}
+const save=()=>{try{localStorage.setItem('hoa12',JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const fx=s=>esc(s).replace(/\^(n?\d?[+−-])/g,'<sup>$1</sup>').replace(/(Cu|Al|Fe|Mg|Hg|Ba|Zn|Ni|Au|Ca|Sn|Pb|R)(\d)\+/g,'$1<sup>$2+</sup>').replace(/(?<![a-z])(Ag|Na|K|Li|H|M)\+/g,'$1<sup>+</sup>').replace(/([A-Z][a-z]?|\))(\d+)/g,'$1<sub>$2</sub>');
+const hasErr=(q,a)=>q.t==2?!!a&&a.some((v,i)=>v!=null&&v!==q.s[i][1]):done(q,a)&&!ok(q,a);
+const num=s=>{const m=String(s).replace(/\s/g,'').replace(',','.').match(/^-?\d+(\.\d+)?/);return m?+m[0]:NaN};
+const done=(q,a)=>q.t==2?!!a&&[0,1,2,3].every(i=>a[i]!=null):a!=null;
+const hits=(q,a)=>q.t==1?+(a===q.a):q.t==3?+(num(a)===num(q.a)):q.s.filter((s,i)=>a&&a[i]===s[1]).length;
+const ok=(q,a)=>hits(q,a)==(q.t==2?4:1);
+const list=c=>Object.keys(Q).filter(k=>!c||Q[k].code==c);
+const wrong=c=>list(c).filter(k=>S.wrong.includes(k));
+const state=k=>{const q=Q[k],a=S.run.ans[k];return done(q,a)?(ok(q,a)?'ok':'no'):''};
+function go(v){view=v;save();render();scrollTo({top:0,behavior:'instant'})}
+function start(keys){if(!keys.length)return;S.run={keys,ans:{}};go('quiz')}
+function bubbles(x,y,n){for(let i=0;i<n;i++){const b=document.createElement('span'),s=8+Math.random()*16;b.className='bub';b.style.cssText=`left:${x+Math.random()*120-60}px;top:${y}px;width:${s}px;height:${s}px;color:var(--${['ok','pink','pri'][i%3]});--x:${Math.random()*140-70}px;animation-delay:${Math.random()*.3}s`;document.body.append(b);setTimeout(()=>b.remove(),1500)}}
+const anim=(hit,good)=>hit?(good?' pop':' shake'):'';
+const why=(good,head,text)=>`<div class="why"><b>${good?'Chính xác!':head}</b> ${fx(text)}</div>`;
+function body(q,a){
+if(q.t==1)return `<div class="opts">${q.o.map((o,i)=>{const L='ABCD'[i],v=a!=null;return `<button class="opt${v?(L==q.a?' ok':L==a?' no':''):''}${anim(fresh&&fresh.val===L,L==q.a)}" data-v="${L}" ${v?'disabled':''}><b>${L}</b><span>${fx(o)}</span></button>`}).join('')}</div>${a!=null?why(a==q.a,'Sai rồi, đáp án là '+q.a+'.',q.e):''}`;
+if(q.t==2)return q.s.map((s,i)=>{const v=a?a[i]:null,d=v!=null;return `<div class="st"><p><b>${'abcd'[i]})</b> ${fx(s[0])}</p><div class="row">${[true,false].map(x=>`<button data-v="${x}" data-i="${i}" class="${d?(x===s[1]?'ok':x===v?'no':''):''}${anim(fresh&&fresh.i===i&&fresh.val===x,x===s[1])}" ${d?'disabled':''}>${x?'Đúng':'Sai'}</button>`).join('')}</div>${d?why(v===s[1],'Chưa đúng.',s[2]):''}</div>`}).join('');
+const d=a!=null,g=d&&ok(q,a);return `<form class="row"><input inputmode="decimal" autocomplete="off" aria-label="Đáp án" placeholder="Nhập số rồi nhấn Enter" value="${d?esc(a):''}" ${d?'disabled':''} class="${d?(g?'ok':'no'):''}${anim(fresh,g)}">${d?'':'<button class="pri">Kiểm tra</button>'}</form>${d?why(g,'Sai rồi, đáp án là '+q.a+'.',q.e):''}`}
+function card(k){const i=S.run.keys.indexOf(k),q=Q[k],s=state(k);return `<article class="box q p${q.t} ${s?'done-'+s:''}" id="q${i}" data-k="${k}"><span class="tag">Câu ${i+1}</span> <span class="mut">mã ${q.code}, câu ${q.n}</span><p><b>${fx(q.q)}</b></p>${body(q,S.run.ans[k])}${hasErr(q,S.run.ans[k])?'<div class="row"><button class="redo">↻ Làm lại câu này</button></div>':''}</article>`}
+function status(){const K=S.run.keys,fin=K.filter(k=>state(k)),right=fin.filter(k=>state(k)=='ok').length;let p=0,m=0;K.forEach(k=>{const q=Q[k],h=hits(q,S.run.ans[k]);m+=q.t==2?1:.25;p+=q.t==2?[0,.1,.25,.5,1][h]:h*.25});
+$('.tube i').style.width=fin.length/K.length*100+'%';$('#count').textContent=`✅ ${right}  ❌ ${fin.length-right}`;
+document.querySelectorAll('[data-go]').forEach(b=>b.className=state(K[b.dataset.go]));
+const e=K.filter(k=>hasErr(Q[k],S.run.ans[k])).length,f=$('.fab2');f.hidden=!e;f.textContent=`↻ Câu sai (${e})`;
+$('#sum').innerHTML=`<h2>${fin.length==K.length?'Hoàn thành bài!':'Điểm hiện tại'}</h2><div class="ring" style="--p:${p/m*100}%"><span class="num">${(p/m*10).toFixed(2).replace('.',',')}</span></div><p>trên thang 10. Đã làm ${fin.length}/${K.length} câu, đúng trọn vẹn ${right} câu.</p><div class="row"><button class="pri" data-act="again">Làm lại bài này</button><button data-act="redo" ${e?'':'disabled'}>Làm lại câu sai ngay tại đây (${e})</button><button data-act="home">Về trang chủ</button></div>`;return fin.length==K.length}
+function render(){const app=$('#app'),r=S.run;
+if(view=='home'){const all=wrong('').length,el=[[6,'C','#5b4cf0'],[1,'H','#0e9f8a'],[8,'O','#e5487f'],[7,'N','#e08600']];
+app.innerHTML=`<header class="hero"><div class="els">${el.map(([n,s,c],i)=>`<div class="el" style="--e:${c};animation-delay:-${i*.7}s"><small>${n}</small><b>${s}</b></div>`).join('')}</div><h1>Ôn tập Hóa 12</h1><p class="mut">Chọn đáp án là biết đúng sai ngay.</p>${r?`<div class="row" style="justify-content:center"><button class="pri" data-act="res">Làm tiếp bài đang dở (${r.keys.filter(k=>state(k)).length}/${r.keys.length})</button></div>`:''}</header>
+<div class="grid">${D.map((e,i)=>`<section class="box exam t${i}"><div class="band"><div>Mã đề<div class="num">${e.code}</div></div><span aria-hidden="true">${['🧪','⚗️'][i]}</span></div><div class="in"><div class="chips"><span>18 trắc nghiệm</span><span>4 đúng/sai</span><span>6 trả lời ngắn</span></div><div class="row"><button class="pri" data-all="${e.code}">Làm đề này</button><button data-wrong="${e.code}" ${wrong(e.code).length?'':'disabled'}>Làm lại câu sai (${wrong(e.code).length})</button></div></div></section>`).join('')}</div>
+<section class="box"><h2>Ôn gộp cả hai đề</h2><p class="mut">${list('').length} câu, trong đó ${all} câu đang cần làm lại.</p><div class="row"><button class="pri" data-all="">Làm lại tất cả bài</button><button data-wrong="" ${all?'':'disabled'}>Làm lại tất cả câu sai (${all})</button></div></section>`;return}
+let last='',html='';r.keys.forEach(k=>{const q=Q[k],g=q.code+q.t;if(g!=last){last=g;html+=`<h3 class="p${q.t}">${['Phần I: Trắc nghiệm','Phần II: Đúng hay sai','Phần III: Trả lời ngắn'][q.t-1]} (mã ${q.code})</h3>`}html+=card(k)});
+app.innerHTML=`<div class="bar"><button data-act="home">Trang chủ</button><div class="tube"><i></i></div><b id="count" style="white-space:pre"></b></div><div class="layout"><div>${html}<section class="box q" id="sum"></section></div><aside class="box"><p><b>Danh sách câu</b></p><nav class="map">${r.keys.map((k,i)=>`<button data-go="${i}">${i+1}</button>`).join('')}</nav></aside></div><button class="pri fab" data-act="list">Danh sách câu</button><button class="redo fab2" data-act="redo" hidden></button>`;status()}
+function redo(keys){const A=S.run.ans;keys=keys.filter(k=>hasErr(Q[k],A[k]));keys.forEach(k=>{const q=Q[k];if(q.t==2)A[k]=A[k].map((v,i)=>v===q.s[i][1]?v:null);else delete A[k];document.querySelector(`[data-k="${k}"]`).outerHTML=card(k)});save();status();if(keys.length)document.querySelector(`[data-k="${keys[0]}"]`).scrollIntoView()}
+function answer(el,val,i){const art=el.closest('[data-k]'),k=art.dataset.k,q=Q[k],A=S.run.ans;let a=A[k],good;
+if(q.t==2){a=A[k]=a||[null,null,null,null];a[i]=val;good=val===q.s[i][1]}else{a=A[k]=val;good=ok(q,a)}
+if(done(q,a)){S.wrong=S.wrong.filter(x=>x!=k);if(!ok(q,a))S.wrong.push(k)}
+const b=el.getBoundingClientRect();fresh={val,i};art.outerHTML=card(k);fresh=null;save();
+if(good)bubbles(b.x+b.width/2,b.y,12);if(status()&&done(q,a))bubbles(innerWidth/2,innerHeight-40,40)}
+$('#app').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,act=d.act;
+if(act=='redo')redo(S.run.keys);
+else if(b.classList.contains('redo'))redo([b.closest('[data-k]').dataset.k]);
+else if(d.v)answer(b,d.i==null?d.v:d.v=='true',d.i==null?null:+d.i);
+else if(d.go!=null){$('aside').classList.remove('open');$('#q'+d.go).scrollIntoView()}
+else if(d.all!=null)start(list(d.all));else if(d.wrong!=null)start(wrong(d.wrong));
+else if(act=='home')go('home');else if(act=='res')go('quiz');else if(act=='list')$('aside').classList.toggle('open');
+else if(act=='again')start(S.run.keys);};
+$('#app').onsubmit=e=>{e.preventDefault();const i=e.target.querySelector('input');if(isNaN(num(i.value))){i.classList.add('shake');setTimeout(()=>i.classList.remove('shake'),500);return}answer(i,i.value.trim(),null)};
 render();
-</script>
-</body>
-</html>
+</script></body></html>
